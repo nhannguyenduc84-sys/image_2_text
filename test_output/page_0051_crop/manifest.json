@@ -1,0 +1,584 @@
+{
+  "source_image": "D:\\Project\\Image_to_text\\table_input\\page_0051.png",
+  "pp_json": "D:\\Project\\Image_to_text\\test_output\\page_0051_crop\\page_0051_res.json",
+  "regions": [
+    {
+      "block_id": 0,
+      "block_order": 1,
+      "block_label": "paragraph_title",
+      "block_content": "BÀI TP ",
+      "is_formula": false,
+      "is_table": false,
+      "lines": [
+        {
+          "line_id": "r0_l000",
+          "crop_path": "D:\\Project\\Image_to_text\\test_output\\page_0051_crop\\cropped_lines\\r0_l000_paragraph_title.jpg"
+        }
+      ]
+    },
+    {
+      "block_id": 1,
+      "block_order": 2,
+      "block_label": "text",
+      "block_content": "7.24. Trong các hàm s sau, nhng hàm s nào là hàm s bc nht? Hãy xác đnh các h s a, b ca chúng.\n",
+      "is_formula": false,
+      "is_table": false,
+      "lines": [
+        {
+          "line_id": "r1_l000",
+          "crop_path": "D:\\Project\\Image_to_text\\test_output\\page_0051_crop\\cropped_lines\\r1_l000_text.jpg"
+        },
+        {
+          "line_id": "r1_l001",
+          "crop_path": "D:\\Project\\Image_to_text\\test_output\\page_0051_crop\\cropped_lines\\r1_l001_text.jpg"
+        }
+      ]
+    },
+    {
+      "block_id": 2,
+      "block_order": 3,
+      "block_label": "text",
+      "block_content": "a) .$y=0\\cdot x-5;$ ",
+      "is_formula": false,
+      "is_table": false,
+      "lines": [
+        {
+          "line_id": "r2_l000",
+          "crop_path": "D:\\Project\\Image_to_text\\test_output\\page_0051_crop\\cropped_lines\\r2_l000_text.jpg"
+        },
+        {
+          "line_id": "r2_l001",
+          "crop_path": "D:\\Project\\Image_to_text\\test_output\\page_0051_crop\\cropped_lines\\r2_l001_text.jpg"
+        }
+      ]
+    },
+    {
+      "block_id": 3,
+      "block_order": 4,
+      "block_label": "text",
+      "block_content": "b) .",
+      "is_formula": false,
+      "is_table": false,
+      "lines": [
+        {
+          "line_id": "r3_l000",
+          "crop_path": "D:\\Project\\Image_to_text\\test_output\\page_0051_crop\\cropped_lines\\r3_l000_text.jpg"
+        }
+      ]
+    },
+    {
+      "block_id": 4,
+      "block_order": 5,
+      "block_label": "formula",
+      "block_content": "b) .y=1-3x;",
+      "is_formula": true,
+      "is_table": false,
+      "lines": [
+        {
+          "line_id": "r4_l000",
+          "crop_path": "D:\\Project\\Image_to_text\\test_output\\page_0051_crop\\cropped_lines\\r4_l000_formula.jpg"
+        }
+      ]
+    },
+    {
+      "block_id": 5,
+      "block_order": 6,
+      "block_label": "text",
+      "block_content": "c) .",
+      "is_formula": false,
+      "is_table": false,
+      "lines": [
+        {
+          "line_id": "r5_l000",
+          "crop_path": "D:\\Project\\Image_to_text\\test_output\\page_0051_crop\\cropped_lines\\r5_l000_text.jpg"
+        }
+      ]
+    },
+    {
+      "block_id": 6,
+      "block_order": 7,
+      "block_label": "formula",
+      "block_content": "c) .y=-0,6x;",
+      "is_formula": true,
+      "is_table": false,
+      "lines": [
+        {
+          "line_id": "r6_l000",
+          "crop_path": "D:\\Project\\Image_to_text\\test_output\\page_0051_crop\\cropped_lines\\r6_l000_formula.jpg"
+        }
+      ]
+    },
+    {
+      "block_id": 7,
+      "block_order": 8,
+      "block_label": "text",
+      "block_content": "d) .",
+      "is_formula": false,
+      "is_table": false,
+      "lines": [
+        {
+          "line_id": "r7_l000",
+          "crop_path": "D:\\Project\\Image_to_text\\test_output\\page_0051_crop\\cropped_lines\\r7_l000_text.jpg"
+        }
+      ]
+    },
+    {
+      "block_id": 8,
+      "block_order": 9,
+      "block_label": "formula",
+      "block_content": "d) .y=\\sqrt{2}(x-1)+3;",
+      "is_formula": true,
+      "is_table": false,
+      "lines": [
+        {
+          "line_id": "r8_l000",
+          "crop_path": "D:\\Project\\Image_to_text\\test_output\\page_0051_crop\\cropped_lines\\r8_l000_formula.jpg"
+        }
+      ]
+    },
+    {
+      "block_id": 9,
+      "block_order": 10,
+      "block_label": "text",
+      "block_content": "e) .",
+      "is_formula": false,
+      "is_table": false,
+      "lines": [
+        {
+          "line_id": "r9_l000",
+          "crop_path": "D:\\Project\\Image_to_text\\test_output\\page_0051_crop\\cropped_lines\\r9_l000_text.jpg"
+        }
+      ]
+    },
+    {
+      "block_id": 10,
+      "block_order": 11,
+      "block_label": "formula",
+      "block_content": "e) .y=2x^{2}+1.",
+      "is_formula": true,
+      "is_table": false,
+      "lines": [
+        {
+          "line_id": "r10_l000",
+          "crop_path": "D:\\Project\\Image_to_text\\test_output\\page_0051_crop\\cropped_lines\\r10_l000_formula.jpg"
+        }
+      ]
+    },
+    {
+      "block_id": 11,
+      "block_order": 12,
+      "block_label": "text",
+      "block_content": "7.25. Cho hàm s bâc nht $y=a x+3$ .",
+      "is_formula": false,
+      "is_table": false,
+      "lines": [
+        {
+          "line_id": "r11_l000",
+          "crop_path": "D:\\Project\\Image_to_text\\test_output\\page_0051_crop\\cropped_lines\\r11_l000_text.jpg"
+        },
+        {
+          "line_id": "r11_l001",
+          "crop_path": "D:\\Project\\Image_to_text\\test_output\\page_0051_crop\\cropped_lines\\r11_l001_text.jpg"
+        },
+        {
+          "line_id": "r11_l002",
+          "crop_path": "D:\\Project\\Image_to_text\\test_output\\page_0051_crop\\cropped_lines\\r11_l002_text.jpg"
+        }
+      ]
+    },
+    {
+      "block_id": 12,
+      "block_order": 13,
+      "block_label": "text",
+      "block_content": "a) Tìm h s a, bit rng khi $x=1\\mathrm{~t h i~}y=5$ ",
+      "is_formula": false,
+      "is_table": false,
+      "lines": [
+        {
+          "line_id": "r12_l000",
+          "crop_path": "D:\\Project\\Image_to_text\\test_output\\page_0051_crop\\cropped_lines\\r12_l000_text.jpg"
+        },
+        {
+          "line_id": "r12_l001",
+          "crop_path": "D:\\Project\\Image_to_text\\test_output\\page_0051_crop\\cropped_lines\\r12_l001_text.jpg"
+        }
+      ]
+    },
+    {
+      "block_id": 13,
+      "block_order": 14,
+      "block_label": "text",
+      "block_content": "b) Vi giá tr a tìm đưc, hãy hoàn thành bng giá tr sau vào v:",
+      "is_formula": false,
+      "is_table": false,
+      "lines": [
+        {
+          "line_id": "r13_l000",
+          "crop_path": "D:\\Project\\Image_to_text\\test_output\\page_0051_crop\\cropped_lines\\r13_l000_text.jpg"
+        }
+      ]
+    },
+    {
+      "block_id": 15,
+      "block_order": 15,
+      "block_label": "text",
+      "block_content": "7.26. V đ th ca các hàm s sau:",
+      "is_formula": false,
+      "is_table": false,
+      "lines": [
+        {
+          "line_id": "r15_l000",
+          "crop_path": "D:\\Project\\Image_to_text\\test_output\\page_0051_crop\\cropped_lines\\r15_l000_text.jpg"
+        }
+      ]
+    },
+    {
+      "block_id": 16,
+      "block_order": 16,
+      "block_label": "text",
+      "block_content": "a) .$y=2x-6;$ b) .$y=-3x+5;$ c)$y=\\frac{3}{2}x.$ ",
+      "is_formula": false,
+      "is_table": false,
+      "lines": [
+        {
+          "line_id": "r16_l000",
+          "crop_path": "D:\\Project\\Image_to_text\\test_output\\page_0051_crop\\cropped_lines\\r16_l000_text.jpg"
+        },
+        {
+          "line_id": "r16_l001",
+          "crop_path": "D:\\Project\\Image_to_text\\test_output\\page_0051_crop\\cropped_lines\\r16_l001_text.jpg"
+        },
+        {
+          "line_id": "r16_l002",
+          "crop_path": "D:\\Project\\Image_to_text\\test_output\\page_0051_crop\\cropped_lines\\r16_l002_text.jpg"
+        },
+        {
+          "line_id": "r16_l003",
+          "crop_path": "D:\\Project\\Image_to_text\\test_output\\page_0051_crop\\cropped_lines\\r16_l003_text.jpg"
+        },
+        {
+          "line_id": "r16_l004",
+          "crop_path": "D:\\Project\\Image_to_text\\test_output\\page_0051_crop\\cropped_lines\\r16_l004_text.jpg"
+        },
+        {
+          "line_id": "r16_l005",
+          "crop_path": "D:\\Project\\Image_to_text\\test_output\\page_0051_crop\\cropped_lines\\r16_l005_text.jpg"
+        }
+      ]
+    },
+    {
+      "block_id": 17,
+      "block_order": 17,
+      "block_label": "text",
+      "block_content": "7.27. Đng euro (EUR) là đơn v tin t chính thc  mt s quc gia thành viên ca Liên minh châu Âu. Vào mt ngày, t giá hi đoái gia đng euro và đng đô la M (USD) là: 1$EUR=1.1052USD$ \n",
+      "is_formula": false,
+      "is_table": false,
+      "lines": [
+        {
+          "line_id": "r17_l000",
+          "crop_path": "D:\\Project\\Image_to_text\\test_output\\page_0051_crop\\cropped_lines\\r17_l000_text.jpg"
+        },
+        {
+          "line_id": "r17_l001",
+          "crop_path": "D:\\Project\\Image_to_text\\test_output\\page_0051_crop\\cropped_lines\\r17_l001_text.jpg"
+        },
+        {
+          "line_id": "r17_l002",
+          "crop_path": "D:\\Project\\Image_to_text\\test_output\\page_0051_crop\\cropped_lines\\r17_l002_text.jpg"
+        },
+        {
+          "line_id": "r17_l003",
+          "crop_path": "D:\\Project\\Image_to_text\\test_output\\page_0051_crop\\cropped_lines\\r17_l003_text.jpg"
+        }
+      ]
+    },
+    {
+      "block_id": 18,
+      "block_order": 18,
+      "block_label": "text",
+      "block_content": "a) Vit công thc đ chuyn đi x eurosang y đô la M. Công thc tính y theo x này có phi là mt hàm s bc nht ca x không?\n",
+      "is_formula": false,
+      "is_table": false,
+      "lines": [
+        {
+          "line_id": "r18_l000",
+          "crop_path": "D:\\Project\\Image_to_text\\test_output\\page_0051_crop\\cropped_lines\\r18_l000_text.jpg"
+        },
+        {
+          "line_id": "r18_l001",
+          "crop_path": "D:\\Project\\Image_to_text\\test_output\\page_0051_crop\\cropped_lines\\r18_l001_text.jpg"
+        }
+      ]
+    },
+    {
+      "block_id": 19,
+      "block_order": 19,
+      "block_label": "text",
+      "block_content": "b) Vào ngày đó, 200 euro có giá tr bng bao nhiêu đô la M?",
+      "is_formula": false,
+      "is_table": false,
+      "lines": [
+        {
+          "line_id": "r19_l000",
+          "crop_path": "D:\\Project\\Image_to_text\\test_output\\page_0051_crop\\cropped_lines\\r19_l000_text.jpg"
+        }
+      ]
+    },
+    {
+      "block_id": 20,
+      "block_order": 20,
+      "block_label": "text",
+      "block_content": "c) Vào ngày đó, 500 đô la M có giá tr bng bao nhiêu euro?",
+      "is_formula": false,
+      "is_table": false,
+      "lines": [
+        {
+          "line_id": "r20_l000",
+          "crop_path": "D:\\Project\\Image_to_text\\test_output\\page_0051_crop\\cropped_lines\\r20_l000_text.jpg"
+        }
+      ]
+    },
+    {
+      "block_id": 21,
+      "block_order": 21,
+      "block_label": "text",
+      "block_content": "7.28. Giá cưc đin thoi c đnh ca mt hãng vin thông bao gm cưc thuê bao là22 000 đng/tháng và cuc gi là 800đng/phút.\n",
+      "is_formula": false,
+      "is_table": false,
+      "lines": [
+        {
+          "line_id": "r21_l000",
+          "crop_path": "D:\\Project\\Image_to_text\\test_output\\page_0051_crop\\cropped_lines\\r21_l000_text.jpg"
+        },
+        {
+          "line_id": "r21_l001",
+          "crop_path": "D:\\Project\\Image_to_text\\test_output\\page_0051_crop\\cropped_lines\\r21_l001_text.jpg"
+        }
+      ]
+    },
+    {
+      "block_id": 22,
+      "block_order": 22,
+      "block_label": "text",
+      "block_content": "a) Lp công thc tính s tin cưc đin thoi y (đng) phi tr trong tháng khi gi x phút.b) Tính s tin cưc đin thoi phi tr khi gi 75 phút.\n",
+      "is_formula": false,
+      "is_table": false,
+      "lines": [
+        {
+          "line_id": "r22_l000",
+          "crop_path": "D:\\Project\\Image_to_text\\test_output\\page_0051_crop\\cropped_lines\\r22_l000_text.jpg"
+        },
+        {
+          "line_id": "r22_l001",
+          "crop_path": "D:\\Project\\Image_to_text\\test_output\\page_0051_crop\\cropped_lines\\r22_l001_text.jpg"
+        }
+      ]
+    },
+    {
+      "block_id": 23,
+      "block_order": 23,
+      "block_label": "text",
+      "block_content": "c) Nu s tin cưc đin thoi phi tr là 94 000 đng thì trong tháng đó thuê bao đãgi bao nhiêu phút?\n",
+      "is_formula": false,
+      "is_table": false,
+      "lines": [
+        {
+          "line_id": "r23_l000",
+          "crop_path": "D:\\Project\\Image_to_text\\test_output\\page_0051_crop\\cropped_lines\\r23_l000_text.jpg"
+        },
+        {
+          "line_id": "r23_l001",
+          "crop_path": "D:\\Project\\Image_to_text\\test_output\\page_0051_crop\\cropped_lines\\r23_l001_text.jpg"
+        }
+      ]
+    },
+    {
+      "block_id": 24,
+      "block_order": 24,
+      "block_label": "text",
+      "block_content": "7.29. Hàm chi phí đơn gin nht là hàm chi phí bc nht $y=a x+b,$ , trong đó b biu th chi phí c đnh ca hot đng kinh doanh và h s a biu th chi phí ca mi mt hàng đưc sn xut. Gi s rng mt xưng sn xut xe đp có chi phí c đnh hng ngày là 36 triu đng vàmi chic xe đp có chi phí sn xut là 1,8 triu đng.a) Vit công thc ca hàm s bc nht biu th chi phíy (triu đng) đ sn xut x (xe đp) trong mt ngày.",
+      "is_formula": false,
+      "is_table": false,
+      "lines": [
+        {
+          "line_id": "r24_l000",
+          "crop_path": "D:\\Project\\Image_to_text\\test_output\\page_0051_crop\\cropped_lines\\r24_l000_text.jpg"
+        },
+        {
+          "line_id": "r24_l001",
+          "crop_path": "D:\\Project\\Image_to_text\\test_output\\page_0051_crop\\cropped_lines\\r24_l001_text.jpg"
+        },
+        {
+          "line_id": "r24_l002",
+          "crop_path": "D:\\Project\\Image_to_text\\test_output\\page_0051_crop\\cropped_lines\\r24_l002_text.jpg"
+        },
+        {
+          "line_id": "r24_l003",
+          "crop_path": "D:\\Project\\Image_to_text\\test_output\\page_0051_crop\\cropped_lines\\r24_l003_text.jpg"
+        },
+        {
+          "line_id": "r24_l004",
+          "crop_path": "D:\\Project\\Image_to_text\\test_output\\page_0051_crop\\cropped_lines\\r24_l004_text.jpg"
+        },
+        {
+          "line_id": "r24_l005",
+          "crop_path": "D:\\Project\\Image_to_text\\test_output\\page_0051_crop\\cropped_lines\\r24_l005_text.jpg"
+        },
+        {
+          "line_id": "r24_l006",
+          "crop_path": "D:\\Project\\Image_to_text\\test_output\\page_0051_crop\\cropped_lines\\r24_l006_text.jpg"
+        },
+        {
+          "line_id": "r24_l007",
+          "crop_path": "D:\\Project\\Image_to_text\\test_output\\page_0051_crop\\cropped_lines\\r24_l007_text.jpg"
+        },
+        {
+          "line_id": "r24_l008",
+          "crop_path": "D:\\Project\\Image_to_text\\test_output\\page_0051_crop\\cropped_lines\\r24_l008_text.jpg"
+        }
+      ]
+    },
+    {
+      "block_id": 25,
+      "block_order": 25,
+      "block_label": "text",
+      "block_content": "b) Vē đ th ca hàm s thu đưc  câu a.",
+      "is_formula": false,
+      "is_table": false,
+      "lines": [
+        {
+          "line_id": "r25_l000",
+          "crop_path": "D:\\Project\\Image_to_text\\test_output\\page_0051_crop\\cropped_lines\\r25_l000_text.jpg"
+        }
+      ]
+    },
+    {
+      "block_id": 27,
+      "block_order": 26,
+      "block_label": "text",
+      "block_content": "c) Chi phí đ sn xut 15 chic xe đp trong mt ngày là bao nhiêu?",
+      "is_formula": false,
+      "is_table": false,
+      "lines": [
+        {
+          "line_id": "r27_l000",
+          "crop_path": "D:\\Project\\Image_to_text\\test_output\\page_0051_crop\\cropped_lines\\r27_l000_text.jpg"
+        }
+      ]
+    },
+    {
+      "block_id": 28,
+      "block_order": 27,
+      "block_label": "text",
+      "block_content": "d) Có th sn xut bao nhiêu chic xe đp trong ngày, nu chi phí trong ngày đó là72 triu đng?\n",
+      "is_formula": false,
+      "is_table": false,
+      "lines": [
+        {
+          "line_id": "r28_l000",
+          "crop_path": "D:\\Project\\Image_to_text\\test_output\\page_0051_crop\\cropped_lines\\r28_l000_text.jpg"
+        },
+        {
+          "line_id": "r28_l001",
+          "crop_path": "D:\\Project\\Image_to_text\\test_output\\page_0051_crop\\cropped_lines\\r28_l001_text.jpg"
+        }
+      ]
+    },
+    {
+      "block_id": 14,
+      "block_order": null,
+      "block_label": "table",
+      "block_content": "<html><body><table><tr><td>?</td><td>?</td><td>?</td><td>?</td><td>?</td><td>y</td></tr><tr><td>2</td><td>1</td><td>0</td><td>-1</td><td>-2</td><td>X</td></tr></table></body></html>",
+      "is_formula": false,
+      "is_table": true,
+      "lines": [
+        {
+          "line_id": "r14_l000",
+          "crop_path": "D:\\Project\\Image_to_text\\test_output\\page_0051_crop\\cropped_lines\\r14_l000_table.jpg"
+        },
+        {
+          "line_id": "r14_l001",
+          "crop_path": "D:\\Project\\Image_to_text\\test_output\\page_0051_crop\\cropped_lines\\r14_l001_table.jpg"
+        },
+        {
+          "line_id": "r14_l002",
+          "crop_path": "D:\\Project\\Image_to_text\\test_output\\page_0051_crop\\cropped_lines\\r14_l002_table.jpg"
+        },
+        {
+          "line_id": "r14_l003",
+          "crop_path": "D:\\Project\\Image_to_text\\test_output\\page_0051_crop\\cropped_lines\\r14_l003_table.jpg"
+        },
+        {
+          "line_id": "r14_l004",
+          "crop_path": "D:\\Project\\Image_to_text\\test_output\\page_0051_crop\\cropped_lines\\r14_l004_table.jpg"
+        },
+        {
+          "line_id": "r14_l005",
+          "crop_path": "D:\\Project\\Image_to_text\\test_output\\page_0051_crop\\cropped_lines\\r14_l005_table.jpg"
+        },
+        {
+          "line_id": "r14_l006",
+          "crop_path": "D:\\Project\\Image_to_text\\test_output\\page_0051_crop\\cropped_lines\\r14_l006_table.jpg"
+        },
+        {
+          "line_id": "r14_l007",
+          "crop_path": "D:\\Project\\Image_to_text\\test_output\\page_0051_crop\\cropped_lines\\r14_l007_table.jpg"
+        },
+        {
+          "line_id": "r14_l008",
+          "crop_path": "D:\\Project\\Image_to_text\\test_output\\page_0051_crop\\cropped_lines\\r14_l008_table.jpg"
+        },
+        {
+          "line_id": "r14_l009",
+          "crop_path": "D:\\Project\\Image_to_text\\test_output\\page_0051_crop\\cropped_lines\\r14_l009_table.jpg"
+        },
+        {
+          "line_id": "r14_l010",
+          "crop_path": "D:\\Project\\Image_to_text\\test_output\\page_0051_crop\\cropped_lines\\r14_l010_table.jpg"
+        },
+        {
+          "line_id": "r14_l011",
+          "crop_path": "D:\\Project\\Image_to_text\\test_output\\page_0051_crop\\cropped_lines\\r14_l011_table.jpg"
+        }
+      ]
+    },
+    {
+      "block_id": 26,
+      "block_order": null,
+      "block_label": "image",
+      "block_content": "C ",
+      "is_formula": false,
+      "is_table": false,
+      "lines": [
+        {
+          "line_id": "r26_l000",
+          "crop_path": "D:\\Project\\Image_to_text\\test_output\\page_0051_crop\\cropped_lines\\r26_l000_image.jpg"
+        }
+      ]
+    },
+    {
+      "block_id": 29,
+      "block_order": null,
+      "block_label": "number",
+      "block_content": "50",
+      "is_formula": false,
+      "is_table": false,
+      "lines": [
+        {
+          "line_id": "r29_l000",
+          "crop_path": "D:\\Project\\Image_to_text\\test_output\\page_0051_crop\\cropped_lines\\r29_l000_number.jpg"
+        }
+      ]
+    }
+  ],
+  "tables": [
+    {
+      "table_id": 14,
+      "rows": 0,
+      "cols": 0,
+      "cells": [],
+      "error": "No cells found"
+    }
+  ],
+  "unassigned": []
+}

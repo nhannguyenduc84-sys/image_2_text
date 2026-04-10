@@ -1,0 +1,366 @@
+{
+  "source_image": "D:\\Project\\Image_to_text\\input\\page_0135.png",
+  "pp_json": "D:\\Project\\Image_to_text\\output_sgk\\stage_data\\page_0135_crop\\page_0135_res.json",
+  "regions": [
+    {
+      "block_id": 1,
+      "block_order": 1,
+      "block_label": "text",
+      "lines": [
+        {
+          "line_id": "r1_l000",
+          "crop_path": "D:\\Project\\Image_to_text\\output_sgk\\stage_data\\page_0135_crop\\cropped_lines\\r1_l000_text.jpg",
+          "is_formula": false
+        },
+        {
+          "line_id": "r1_l001",
+          "crop_path": "D:\\Project\\Image_to_text\\output_sgk\\stage_data\\page_0135_crop\\cropped_lines\\r1_l001_text.jpg",
+          "is_formula": false
+        },
+        {
+          "line_id": "r1_l002",
+          "crop_path": "D:\\Project\\Image_to_text\\output_sgk\\stage_data\\page_0135_crop\\cropped_lines\\r1_l002_text.jpg",
+          "is_formula": false
+        }
+      ]
+    },
+    {
+      "block_id": 2,
+      "block_order": 2,
+      "block_label": "text",
+      "lines": [
+        {
+          "line_id": "r2_l000",
+          "crop_path": "D:\\Project\\Image_to_text\\output_sgk\\stage_data\\page_0135_crop\\cropped_lines\\r2_l000_text.jpg",
+          "is_formula": false
+        },
+        {
+          "line_id": "r2_l001",
+          "crop_path": "D:\\Project\\Image_to_text\\output_sgk\\stage_data\\page_0135_crop\\cropped_lines\\r2_l001_text.jpg",
+          "is_formula": false
+        }
+      ]
+    },
+    {
+      "block_id": 3,
+      "block_order": 3,
+      "block_label": "paragraph_title",
+      "lines": [
+        {
+          "line_id": "r3_l000",
+          "crop_path": "D:\\Project\\Image_to_text\\output_sgk\\stage_data\\page_0135_crop\\cropped_lines\\r3_l000_paragraph_title.jpg",
+          "is_formula": false
+        }
+      ]
+    },
+    {
+      "block_id": 4,
+      "block_order": 4,
+      "block_label": "text",
+      "lines": [
+        {
+          "line_id": "r4_l000",
+          "crop_path": "D:\\Project\\Image_to_text\\output_sgk\\stage_data\\page_0135_crop\\cropped_lines\\r4_l000_text.jpg",
+          "is_formula": false
+        }
+      ]
+    },
+    {
+      "block_id": 5,
+      "block_order": 5,
+      "block_label": "text",
+      "lines": [
+        {
+          "line_id": "r5_l000",
+          "crop_path": "D:\\Project\\Image_to_text\\output_sgk\\stage_data\\page_0135_crop\\cropped_lines\\r5_l000_text.jpg",
+          "is_formula": false
+        },
+        {
+          "line_id": "r5_l001",
+          "crop_path": "D:\\Project\\Image_to_text\\output_sgk\\stage_data\\page_0135_crop\\cropped_lines\\r5_l001_text.jpg",
+          "is_formula": false
+        },
+        {
+          "line_id": "r5_l002",
+          "crop_path": "D:\\Project\\Image_to_text\\output_sgk\\stage_data\\page_0135_crop\\cropped_lines\\r5_l002_text.jpg",
+          "is_formula": false
+        },
+        {
+          "line_id": "r5_l003",
+          "crop_path": "D:\\Project\\Image_to_text\\output_sgk\\stage_data\\page_0135_crop\\cropped_lines\\r5_l003_text.jpg",
+          "is_formula": false
+        }
+      ]
+    },
+    {
+      "block_id": 0,
+      "block_order": null,
+      "block_label": "table",
+      "lines": [
+        {
+          "line_id": "r0_l000",
+          "crop_path": "D:\\Project\\Image_to_text\\output_sgk\\stage_data\\page_0135_crop\\cropped_lines\\r0_l000_table.jpg",
+          "is_formula": false
+        },
+        {
+          "line_id": "r0_l001",
+          "crop_path": "D:\\Project\\Image_to_text\\output_sgk\\stage_data\\page_0135_crop\\cropped_lines\\r0_l001_table.jpg",
+          "is_formula": false
+        },
+        {
+          "line_id": "r0_l002",
+          "crop_path": "D:\\Project\\Image_to_text\\output_sgk\\stage_data\\page_0135_crop\\cropped_lines\\r0_l002_table.jpg",
+          "is_formula": false
+        },
+        {
+          "line_id": "r0_l003",
+          "crop_path": "D:\\Project\\Image_to_text\\output_sgk\\stage_data\\page_0135_crop\\cropped_lines\\r0_l003_table.jpg",
+          "is_formula": false
+        },
+        {
+          "line_id": "r0_l004",
+          "crop_path": "D:\\Project\\Image_to_text\\output_sgk\\stage_data\\page_0135_crop\\cropped_lines\\r0_l004_table.jpg",
+          "is_formula": false
+        },
+        {
+          "line_id": "r0_l005",
+          "crop_path": "D:\\Project\\Image_to_text\\output_sgk\\stage_data\\page_0135_crop\\cropped_lines\\r0_l005_table.jpg",
+          "is_formula": false
+        },
+        {
+          "line_id": "r0_l006",
+          "crop_path": "D:\\Project\\Image_to_text\\output_sgk\\stage_data\\page_0135_crop\\cropped_lines\\r0_l006_table.jpg",
+          "is_formula": false
+        },
+        {
+          "line_id": "r0_l007",
+          "crop_path": "D:\\Project\\Image_to_text\\output_sgk\\stage_data\\page_0135_crop\\cropped_lines\\r0_l007_table.jpg",
+          "is_formula": false
+        },
+        {
+          "line_id": "r0_l008",
+          "crop_path": "D:\\Project\\Image_to_text\\output_sgk\\stage_data\\page_0135_crop\\cropped_lines\\r0_l008_table.jpg",
+          "is_formula": false
+        },
+        {
+          "line_id": "r0_l009",
+          "crop_path": "D:\\Project\\Image_to_text\\output_sgk\\stage_data\\page_0135_crop\\cropped_lines\\r0_l009_table.jpg",
+          "is_formula": false
+        },
+        {
+          "line_id": "r0_l010",
+          "crop_path": "D:\\Project\\Image_to_text\\output_sgk\\stage_data\\page_0135_crop\\cropped_lines\\r0_l010_table.jpg",
+          "is_formula": false
+        },
+        {
+          "line_id": "r0_l011",
+          "crop_path": "D:\\Project\\Image_to_text\\output_sgk\\stage_data\\page_0135_crop\\cropped_lines\\r0_l011_table.jpg",
+          "is_formula": false
+        },
+        {
+          "line_id": "r0_l012",
+          "crop_path": "D:\\Project\\Image_to_text\\output_sgk\\stage_data\\page_0135_crop\\cropped_lines\\r0_l012_table.jpg",
+          "is_formula": false
+        },
+        {
+          "line_id": "r0_l013",
+          "crop_path": "D:\\Project\\Image_to_text\\output_sgk\\stage_data\\page_0135_crop\\cropped_lines\\r0_l013_table.jpg",
+          "is_formula": false
+        },
+        {
+          "line_id": "r0_l014",
+          "crop_path": "D:\\Project\\Image_to_text\\output_sgk\\stage_data\\page_0135_crop\\cropped_lines\\r0_l014_table.jpg",
+          "is_formula": false
+        },
+        {
+          "line_id": "r0_l015",
+          "crop_path": "D:\\Project\\Image_to_text\\output_sgk\\stage_data\\page_0135_crop\\cropped_lines\\r0_l015_table.jpg",
+          "is_formula": false
+        },
+        {
+          "line_id": "r0_l016",
+          "crop_path": "D:\\Project\\Image_to_text\\output_sgk\\stage_data\\page_0135_crop\\cropped_lines\\r0_l016_table.jpg",
+          "is_formula": false
+        },
+        {
+          "line_id": "r0_l017",
+          "crop_path": "D:\\Project\\Image_to_text\\output_sgk\\stage_data\\page_0135_crop\\cropped_lines\\r0_l017_table.jpg",
+          "is_formula": false
+        },
+        {
+          "line_id": "r0_l018",
+          "crop_path": "D:\\Project\\Image_to_text\\output_sgk\\stage_data\\page_0135_crop\\cropped_lines\\r0_l018_table.jpg",
+          "is_formula": false
+        },
+        {
+          "line_id": "r0_l019",
+          "crop_path": "D:\\Project\\Image_to_text\\output_sgk\\stage_data\\page_0135_crop\\cropped_lines\\r0_l019_table.jpg",
+          "is_formula": false
+        },
+        {
+          "line_id": "r0_l020",
+          "crop_path": "D:\\Project\\Image_to_text\\output_sgk\\stage_data\\page_0135_crop\\cropped_lines\\r0_l020_table.jpg",
+          "is_formula": false
+        },
+        {
+          "line_id": "r0_l021",
+          "crop_path": "D:\\Project\\Image_to_text\\output_sgk\\stage_data\\page_0135_crop\\cropped_lines\\r0_l021_table.jpg",
+          "is_formula": false
+        },
+        {
+          "line_id": "r0_l022",
+          "crop_path": "D:\\Project\\Image_to_text\\output_sgk\\stage_data\\page_0135_crop\\cropped_lines\\r0_l022_table.jpg",
+          "is_formula": false
+        },
+        {
+          "line_id": "r0_l023",
+          "crop_path": "D:\\Project\\Image_to_text\\output_sgk\\stage_data\\page_0135_crop\\cropped_lines\\r0_l023_table.jpg",
+          "is_formula": false
+        },
+        {
+          "line_id": "r0_l024",
+          "crop_path": "D:\\Project\\Image_to_text\\output_sgk\\stage_data\\page_0135_crop\\cropped_lines\\r0_l024_table.jpg",
+          "is_formula": false
+        },
+        {
+          "line_id": "r0_l025",
+          "crop_path": "D:\\Project\\Image_to_text\\output_sgk\\stage_data\\page_0135_crop\\cropped_lines\\r0_l025_table.jpg",
+          "is_formula": false
+        },
+        {
+          "line_id": "r0_l026",
+          "crop_path": "D:\\Project\\Image_to_text\\output_sgk\\stage_data\\page_0135_crop\\cropped_lines\\r0_l026_table.jpg",
+          "is_formula": false
+        },
+        {
+          "line_id": "r0_l027",
+          "crop_path": "D:\\Project\\Image_to_text\\output_sgk\\stage_data\\page_0135_crop\\cropped_lines\\r0_l027_table.jpg",
+          "is_formula": false
+        },
+        {
+          "line_id": "r0_l028",
+          "crop_path": "D:\\Project\\Image_to_text\\output_sgk\\stage_data\\page_0135_crop\\cropped_lines\\r0_l028_table.jpg",
+          "is_formula": false
+        },
+        {
+          "line_id": "r0_l029",
+          "crop_path": "D:\\Project\\Image_to_text\\output_sgk\\stage_data\\page_0135_crop\\cropped_lines\\r0_l029_table.jpg",
+          "is_formula": false
+        },
+        {
+          "line_id": "r0_l030",
+          "crop_path": "D:\\Project\\Image_to_text\\output_sgk\\stage_data\\page_0135_crop\\cropped_lines\\r0_l030_table.jpg",
+          "is_formula": false
+        },
+        {
+          "line_id": "r0_l031",
+          "crop_path": "D:\\Project\\Image_to_text\\output_sgk\\stage_data\\page_0135_crop\\cropped_lines\\r0_l031_table.jpg",
+          "is_formula": false
+        },
+        {
+          "line_id": "r0_l032",
+          "crop_path": "D:\\Project\\Image_to_text\\output_sgk\\stage_data\\page_0135_crop\\cropped_lines\\r0_l032_table.jpg",
+          "is_formula": false
+        },
+        {
+          "line_id": "r0_l033",
+          "crop_path": "D:\\Project\\Image_to_text\\output_sgk\\stage_data\\page_0135_crop\\cropped_lines\\r0_l033_table.jpg",
+          "is_formula": false
+        },
+        {
+          "line_id": "r0_l034",
+          "crop_path": "D:\\Project\\Image_to_text\\output_sgk\\stage_data\\page_0135_crop\\cropped_lines\\r0_l034_table.jpg",
+          "is_formula": false
+        },
+        {
+          "line_id": "r0_l035",
+          "crop_path": "D:\\Project\\Image_to_text\\output_sgk\\stage_data\\page_0135_crop\\cropped_lines\\r0_l035_table.jpg",
+          "is_formula": false
+        },
+        {
+          "line_id": "r0_l036",
+          "crop_path": "D:\\Project\\Image_to_text\\output_sgk\\stage_data\\page_0135_crop\\cropped_lines\\r0_l036_table.jpg",
+          "is_formula": false
+        },
+        {
+          "line_id": "r0_l037",
+          "crop_path": "D:\\Project\\Image_to_text\\output_sgk\\stage_data\\page_0135_crop\\cropped_lines\\r0_l037_table.jpg",
+          "is_formula": false
+        },
+        {
+          "line_id": "r0_l038",
+          "crop_path": "D:\\Project\\Image_to_text\\output_sgk\\stage_data\\page_0135_crop\\cropped_lines\\r0_l038_table.jpg",
+          "is_formula": false
+        },
+        {
+          "line_id": "r0_l039",
+          "crop_path": "D:\\Project\\Image_to_text\\output_sgk\\stage_data\\page_0135_crop\\cropped_lines\\r0_l039_table.jpg",
+          "is_formula": false
+        },
+        {
+          "line_id": "r0_l040",
+          "crop_path": "D:\\Project\\Image_to_text\\output_sgk\\stage_data\\page_0135_crop\\cropped_lines\\r0_l040_table.jpg",
+          "is_formula": false
+        },
+        {
+          "line_id": "r0_l041",
+          "crop_path": "D:\\Project\\Image_to_text\\output_sgk\\stage_data\\page_0135_crop\\cropped_lines\\r0_l041_table.jpg",
+          "is_formula": false
+        },
+        {
+          "line_id": "r0_l042",
+          "crop_path": "D:\\Project\\Image_to_text\\output_sgk\\stage_data\\page_0135_crop\\cropped_lines\\r0_l042_table.jpg",
+          "is_formula": false
+        },
+        {
+          "line_id": "r0_l043",
+          "crop_path": "D:\\Project\\Image_to_text\\output_sgk\\stage_data\\page_0135_crop\\cropped_lines\\r0_l043_table.jpg",
+          "is_formula": false
+        },
+        {
+          "line_id": "r0_l044",
+          "crop_path": "D:\\Project\\Image_to_text\\output_sgk\\stage_data\\page_0135_crop\\cropped_lines\\r0_l044_table.jpg",
+          "is_formula": false
+        },
+        {
+          "line_id": "r0_l045",
+          "crop_path": "D:\\Project\\Image_to_text\\output_sgk\\stage_data\\page_0135_crop\\cropped_lines\\r0_l045_table.jpg",
+          "is_formula": false
+        },
+        {
+          "line_id": "r0_l046",
+          "crop_path": "D:\\Project\\Image_to_text\\output_sgk\\stage_data\\page_0135_crop\\cropped_lines\\r0_l046_table.jpg",
+          "is_formula": false
+        },
+        {
+          "line_id": "r0_l047",
+          "crop_path": "D:\\Project\\Image_to_text\\output_sgk\\stage_data\\page_0135_crop\\cropped_lines\\r0_l047_table.jpg",
+          "is_formula": false
+        },
+        {
+          "line_id": "r0_l048",
+          "crop_path": "D:\\Project\\Image_to_text\\output_sgk\\stage_data\\page_0135_crop\\cropped_lines\\r0_l048_table.jpg",
+          "is_formula": false
+        },
+        {
+          "line_id": "r0_l049",
+          "crop_path": "D:\\Project\\Image_to_text\\output_sgk\\stage_data\\page_0135_crop\\cropped_lines\\r0_l049_table.jpg",
+          "is_formula": false
+        }
+      ]
+    },
+    {
+      "block_id": 6,
+      "block_order": null,
+      "block_label": "number",
+      "lines": [
+        {
+          "line_id": "r6_l000",
+          "crop_path": "D:\\Project\\Image_to_text\\output_sgk\\stage_data\\page_0135_crop\\cropped_lines\\r6_l000_number.jpg",
+          "is_formula": false
+        }
+      ]
+    }
+  ],
+  "unassigned": []
+}

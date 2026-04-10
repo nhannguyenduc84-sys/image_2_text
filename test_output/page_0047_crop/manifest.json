@@ -1,0 +1,473 @@
+{
+  "source_image": "D:\\Project\\Image_to_text\\table_input\\page_0047.png",
+  "pp_json": "D:\\Project\\Image_to_text\\test_output\\page_0047_crop\\page_0047_res.json",
+  "regions": [
+    {
+      "block_id": 1,
+      "block_order": 1,
+      "block_label": "text",
+      "block_content": "Theo bng đã hoàn thành, cân nng có phi là hàm s ca tui không? Vì sao?",
+      "is_formula": false,
+      "is_table": false,
+      "lines": [
+        {
+          "line_id": "r1_l000",
+          "crop_path": "D:\\Project\\Image_to_text\\test_output\\page_0047_crop\\cropped_lines\\r1_l000_text.jpg"
+        }
+      ]
+    },
+    {
+      "block_id": 4,
+      "block_order": 2,
+      "block_label": "text",
+      "block_content": "7.23. Hình 7.10 là đ thi ca hàm s mô t nhit đ T (°C) ti các thi đim t (gi) ca mt thành ph  châu Âu t gia trưa đn 6 gi ti.\n",
+      "is_formula": false,
+      "is_table": false,
+      "lines": [
+        {
+          "line_id": "r4_l000",
+          "crop_path": "D:\\Project\\Image_to_text\\test_output\\page_0047_crop\\cropped_lines\\r4_l000_text.jpg"
+        },
+        {
+          "line_id": "r4_l001",
+          "crop_path": "D:\\Project\\Image_to_text\\test_output\\page_0047_crop\\cropped_lines\\r4_l001_text.jpg"
+        },
+        {
+          "line_id": "r4_l002",
+          "crop_path": "D:\\Project\\Image_to_text\\test_output\\page_0047_crop\\cropped_lines\\r4_l002_text.jpg"
+        },
+        {
+          "line_id": "r4_l003",
+          "crop_path": "D:\\Project\\Image_to_text\\test_output\\page_0047_crop\\cropped_lines\\r4_l003_text.jpg"
+        }
+      ]
+    },
+    {
+      "block_id": 5,
+      "block_order": 3,
+      "block_label": "text",
+      "block_content": "a) Tìm T(1), T(2), T(5) và gii thích ý nghĩa ca các s này.\n",
+      "is_formula": false,
+      "is_table": false,
+      "lines": [
+        {
+          "line_id": "r5_l000",
+          "crop_path": "D:\\Project\\Image_to_text\\test_output\\page_0047_crop\\cropped_lines\\r5_l000_text.jpg"
+        },
+        {
+          "line_id": "r5_l001",
+          "crop_path": "D:\\Project\\Image_to_text\\test_output\\page_0047_crop\\cropped_lines\\r5_l001_text.jpg"
+        }
+      ]
+    },
+    {
+      "block_id": 6,
+      "block_order": 4,
+      "block_label": "text",
+      "block_content": "b) Trong hai giá tr T(1) và T(4), giá tr nào ln hơn?\n",
+      "is_formula": false,
+      "is_table": false,
+      "lines": [
+        {
+          "line_id": "r6_l000",
+          "crop_path": "D:\\Project\\Image_to_text\\test_output\\page_0047_crop\\cropped_lines\\r6_l000_text.jpg"
+        },
+        {
+          "line_id": "r6_l001",
+          "crop_path": "D:\\Project\\Image_to_text\\test_output\\page_0047_crop\\cropped_lines\\r6_l001_text.jpg"
+        }
+      ]
+    },
+    {
+      "block_id": 7,
+      "block_order": 5,
+      "block_label": "text",
+      "block_content": "c) Tìm t sao cho $T(t)=5$ ",
+      "is_formula": false,
+      "is_table": false,
+      "lines": [
+        {
+          "line_id": "r7_l000",
+          "crop_path": "D:\\Project\\Image_to_text\\test_output\\page_0047_crop\\cropped_lines\\r7_l000_text.jpg"
+        },
+        {
+          "line_id": "r7_l001",
+          "crop_path": "D:\\Project\\Image_to_text\\test_output\\page_0047_crop\\cropped_lines\\r7_l001_text.jpg"
+        }
+      ]
+    },
+    {
+      "block_id": 8,
+      "block_order": 6,
+      "block_label": "text",
+      "block_content": "d) Trong khong thi gian nào thì nhit đcao hơn 5 °C?\n",
+      "is_formula": false,
+      "is_table": false,
+      "lines": [
+        {
+          "line_id": "r8_l000",
+          "crop_path": "D:\\Project\\Image_to_text\\test_output\\page_0047_crop\\cropped_lines\\r8_l000_text.jpg"
+        },
+        {
+          "line_id": "r8_l001",
+          "crop_path": "D:\\Project\\Image_to_text\\test_output\\page_0047_crop\\cropped_lines\\r8_l001_text.jpg"
+        }
+      ]
+    },
+    {
+      "block_id": 9,
+      "block_order": 7,
+      "block_label": "paragraph_title",
+      "block_content": "EM CÓ BIT ",
+      "is_formula": false,
+      "is_table": false,
+      "lines": [
+        {
+          "line_id": "r9_l000",
+          "crop_path": "D:\\Project\\Image_to_text\\test_output\\page_0047_crop\\cropped_lines\\r9_l000_paragraph_title.jpg"
+        }
+      ]
+    },
+    {
+      "block_id": 10,
+      "block_order": 8,
+      "block_label": "text",
+      "block_content": "Nhàtoán \n\n",
+      "is_formula": false,
+      "is_table": false,
+      "lines": [
+        {
+          "line_id": "r10_l000",
+          "crop_path": "D:\\Project\\Image_to_text\\test_output\\page_0047_crop\\cropped_lines\\r10_l000_text.jpg"
+        },
+        {
+          "line_id": "r10_l001",
+          "crop_path": "D:\\Project\\Image_to_text\\test_output\\page_0047_crop\\cropped_lines\\r10_l001_text.jpg"
+        }
+      ]
+    },
+    {
+      "block_id": 11,
+      "block_order": 9,
+      "block_label": "text",
+      "block_content": "RenéDescartes là nhà trit hc, nhà khoa hc, nhà toán hc ngưi Pháp.Ông sinh ngày 31 tháng 3 năm 1596  La Haye en Touraine,ngày nay làvùng Descartes. Ông mt ngày 11 tháng 2 năm 1650 ti Stockholm,, Thuy Đin.\n",
+      "is_formula": false,
+      "is_table": false,
+      "lines": [
+        {
+          "line_id": "r11_l000",
+          "crop_path": "D:\\Project\\Image_to_text\\test_output\\page_0047_crop\\cropped_lines\\r11_l000_text.jpg"
+        },
+        {
+          "line_id": "r11_l001",
+          "crop_path": "D:\\Project\\Image_to_text\\test_output\\page_0047_crop\\cropped_lines\\r11_l001_text.jpg"
+        },
+        {
+          "line_id": "r11_l002",
+          "crop_path": "D:\\Project\\Image_to_text\\test_output\\page_0047_crop\\cropped_lines\\r11_l002_text.jpg"
+        },
+        {
+          "line_id": "r11_l003",
+          "crop_path": "D:\\Project\\Image_to_text\\test_output\\page_0047_crop\\cropped_lines\\r11_l003_text.jpg"
+        },
+        {
+          "line_id": "r11_l004",
+          "crop_path": "D:\\Project\\Image_to_text\\test_output\\page_0047_crop\\cropped_lines\\r11_l004_text.jpg"
+        },
+        {
+          "line_id": "r11_l005",
+          "crop_path": "D:\\Project\\Image_to_text\\test_output\\page_0047_crop\\cropped_lines\\r11_l005_text.jpg"
+        },
+        {
+          "line_id": "r11_l006",
+          "crop_path": "D:\\Project\\Image_to_text\\test_output\\page_0047_crop\\cropped_lines\\r11_l006_text.jpg"
+        },
+        {
+          "line_id": "r11_l007",
+          "crop_path": "D:\\Project\\Image_to_text\\test_output\\page_0047_crop\\cropped_lines\\r11_l007_text.jpg"
+        },
+        {
+          "line_id": "r11_l008",
+          "crop_path": "D:\\Project\\Image_to_text\\test_output\\page_0047_crop\\cropped_lines\\r11_l008_text.jpg"
+        },
+        {
+          "line_id": "r11_l009",
+          "crop_path": "D:\\Project\\Image_to_text\\test_output\\page_0047_crop\\cropped_lines\\r11_l009_text.jpg"
+        },
+        {
+          "line_id": "r11_l010",
+          "crop_path": "D:\\Project\\Image_to_text\\test_output\\page_0047_crop\\cropped_lines\\r11_l010_text.jpg"
+        },
+        {
+          "line_id": "r11_l011",
+          "crop_path": "D:\\Project\\Image_to_text\\test_output\\page_0047_crop\\cropped_lines\\r11_l011_text.jpg"
+        },
+        {
+          "line_id": "r11_l012",
+          "crop_path": "D:\\Project\\Image_to_text\\test_output\\page_0047_crop\\cropped_lines\\r11_l012_text.jpg"
+        },
+        {
+          "line_id": "r11_l013",
+          "crop_path": "D:\\Project\\Image_to_text\\test_output\\page_0047_crop\\cropped_lines\\r11_l013_text.jpg"
+        }
+      ]
+    },
+    {
+      "block_id": 12,
+      "block_order": 10,
+      "block_label": "text",
+      "block_content": "Đóng  góp lón nht trong toán hc ca Descartes là đã gii thiu khái nim h to đ, ngày nay thưng gi là h to đ Descartes, cung cp công c đ có th dng đi s trong vic nghiên cu hình hc, gip thng nht đi s và hình hc Euclid. Đóng góp này ca ông có nh hưng ln đn s phát trin ca các lĩnh vc như hình hc gii tích,phép tính vi tích phân và khoa hc bn đ.\n",
+      "is_formula": false,
+      "is_table": false,
+      "lines": [
+        {
+          "line_id": "r12_l000",
+          "crop_path": "D:\\Project\\Image_to_text\\test_output\\page_0047_crop\\cropped_lines\\r12_l000_text.jpg"
+        },
+        {
+          "line_id": "r12_l001",
+          "crop_path": "D:\\Project\\Image_to_text\\test_output\\page_0047_crop\\cropped_lines\\r12_l001_text.jpg"
+        },
+        {
+          "line_id": "r12_l002",
+          "crop_path": "D:\\Project\\Image_to_text\\test_output\\page_0047_crop\\cropped_lines\\r12_l002_text.jpg"
+        },
+        {
+          "line_id": "r12_l003",
+          "crop_path": "D:\\Project\\Image_to_text\\test_output\\page_0047_crop\\cropped_lines\\r12_l003_text.jpg"
+        },
+        {
+          "line_id": "r12_l004",
+          "crop_path": "D:\\Project\\Image_to_text\\test_output\\page_0047_crop\\cropped_lines\\r12_l004_text.jpg"
+        },
+        {
+          "line_id": "r12_l005",
+          "crop_path": "D:\\Project\\Image_to_text\\test_output\\page_0047_crop\\cropped_lines\\r12_l005_text.jpg"
+        },
+        {
+          "line_id": "r12_l006",
+          "crop_path": "D:\\Project\\Image_to_text\\test_output\\page_0047_crop\\cropped_lines\\r12_l006_text.jpg"
+        },
+        {
+          "line_id": "r12_l007",
+          "crop_path": "D:\\Project\\Image_to_text\\test_output\\page_0047_crop\\cropped_lines\\r12_l007_text.jpg"
+        },
+        {
+          "line_id": "r12_l008",
+          "crop_path": "D:\\Project\\Image_to_text\\test_output\\page_0047_crop\\cropped_lines\\r12_l008_text.jpg"
+        }
+      ]
+    },
+    {
+      "block_id": 15,
+      "block_order": 11,
+      "block_label": "text",
+      "block_content": "Descartes cũng có nhng đng góp v lí thuyt các đng thc. Ông là ngưi đu tiên đ xut vic s dng nhng ch cái cui cùng ca bng ch cái Latinh đ ch các n s và dùng nhng ch cái đu tiên ca bng ch cái đ ch các giá tr đã bit. ng cng đã sáng to ra h thng kí hiu đ mô t lu tha ca các s (chng hn trong biu thc x²). Mt khác, chính ông đã thit lp ra phương pháp, gi là phương pháp du hiu Descartes, đ tìm s nghim âm và s nghim dương ca mt đa thc bt kì.\n",
+      "is_formula": false,
+      "is_table": false,
+      "lines": [
+        {
+          "line_id": "r15_l000",
+          "crop_path": "D:\\Project\\Image_to_text\\test_output\\page_0047_crop\\cropped_lines\\r15_l000_text.jpg"
+        },
+        {
+          "line_id": "r15_l001",
+          "crop_path": "D:\\Project\\Image_to_text\\test_output\\page_0047_crop\\cropped_lines\\r15_l001_text.jpg"
+        },
+        {
+          "line_id": "r15_l002",
+          "crop_path": "D:\\Project\\Image_to_text\\test_output\\page_0047_crop\\cropped_lines\\r15_l002_text.jpg"
+        },
+        {
+          "line_id": "r15_l003",
+          "crop_path": "D:\\Project\\Image_to_text\\test_output\\page_0047_crop\\cropped_lines\\r15_l003_text.jpg"
+        },
+        {
+          "line_id": "r15_l004",
+          "crop_path": "D:\\Project\\Image_to_text\\test_output\\page_0047_crop\\cropped_lines\\r15_l004_text.jpg"
+        },
+        {
+          "line_id": "r15_l005",
+          "crop_path": "D:\\Project\\Image_to_text\\test_output\\page_0047_crop\\cropped_lines\\r15_l005_text.jpg"
+        }
+      ]
+    },
+    {
+      "block_id": 0,
+      "block_order": null,
+      "block_label": "table",
+      "block_content": "<html><body><table><tr><td>Tên</td><td>An</td><td>Bình</td><td>Hung</td><td>Vit</td></tr><tr><td>Tui</td><td>?</td><td>?</td><td>?</td><td>?</td></tr><tr><td>Cân nng (kg)</td><td>?</td><td>?</td><td>?</td><td>?</td></tr></table></body></html>",
+      "is_formula": false,
+      "is_table": true,
+      "lines": [
+        {
+          "line_id": "r0_l000",
+          "crop_path": "D:\\Project\\Image_to_text\\test_output\\page_0047_crop\\cropped_lines\\r0_l000_table.jpg"
+        },
+        {
+          "line_id": "r0_l001",
+          "crop_path": "D:\\Project\\Image_to_text\\test_output\\page_0047_crop\\cropped_lines\\r0_l001_table.jpg"
+        },
+        {
+          "line_id": "r0_l002",
+          "crop_path": "D:\\Project\\Image_to_text\\test_output\\page_0047_crop\\cropped_lines\\r0_l002_table.jpg"
+        },
+        {
+          "line_id": "r0_l003",
+          "crop_path": "D:\\Project\\Image_to_text\\test_output\\page_0047_crop\\cropped_lines\\r0_l003_table.jpg"
+        },
+        {
+          "line_id": "r0_l004",
+          "crop_path": "D:\\Project\\Image_to_text\\test_output\\page_0047_crop\\cropped_lines\\r0_l004_table.jpg"
+        },
+        {
+          "line_id": "r0_l005",
+          "crop_path": "D:\\Project\\Image_to_text\\test_output\\page_0047_crop\\cropped_lines\\r0_l005_table.jpg"
+        },
+        {
+          "line_id": "r0_l006",
+          "crop_path": "D:\\Project\\Image_to_text\\test_output\\page_0047_crop\\cropped_lines\\r0_l006_table.jpg"
+        },
+        {
+          "line_id": "r0_l007",
+          "crop_path": "D:\\Project\\Image_to_text\\test_output\\page_0047_crop\\cropped_lines\\r0_l007_table.jpg"
+        },
+        {
+          "line_id": "r0_l008",
+          "crop_path": "D:\\Project\\Image_to_text\\test_output\\page_0047_crop\\cropped_lines\\r0_l008_table.jpg"
+        },
+        {
+          "line_id": "r0_l009",
+          "crop_path": "D:\\Project\\Image_to_text\\test_output\\page_0047_crop\\cropped_lines\\r0_l009_table.jpg"
+        },
+        {
+          "line_id": "r0_l010",
+          "crop_path": "D:\\Project\\Image_to_text\\test_output\\page_0047_crop\\cropped_lines\\r0_l010_table.jpg"
+        },
+        {
+          "line_id": "r0_l011",
+          "crop_path": "D:\\Project\\Image_to_text\\test_output\\page_0047_crop\\cropped_lines\\r0_l011_table.jpg"
+        },
+        {
+          "line_id": "r0_l012",
+          "crop_path": "D:\\Project\\Image_to_text\\test_output\\page_0047_crop\\cropped_lines\\r0_l012_table.jpg"
+        },
+        {
+          "line_id": "r0_l013",
+          "crop_path": "D:\\Project\\Image_to_text\\test_output\\page_0047_crop\\cropped_lines\\r0_l013_table.jpg"
+        },
+        {
+          "line_id": "r0_l014",
+          "crop_path": "D:\\Project\\Image_to_text\\test_output\\page_0047_crop\\cropped_lines\\r0_l014_table.jpg"
+        }
+      ]
+    },
+    {
+      "block_id": 2,
+      "block_order": null,
+      "block_label": "chart",
+      "block_content": "T(°C)\n\n8\n\n→\n\n6\n\n5\n\n3a S \n",
+      "is_formula": false,
+      "is_table": false,
+      "lines": [
+        {
+          "line_id": "r2_l000",
+          "crop_path": "D:\\Project\\Image_to_text\\test_output\\page_0047_crop\\cropped_lines\\r2_l000_chart.jpg"
+        },
+        {
+          "line_id": "r2_l001",
+          "crop_path": "D:\\Project\\Image_to_text\\test_output\\page_0047_crop\\cropped_lines\\r2_l001_chart.jpg"
+        },
+        {
+          "line_id": "r2_l002",
+          "crop_path": "D:\\Project\\Image_to_text\\test_output\\page_0047_crop\\cropped_lines\\r2_l002_chart.jpg"
+        },
+        {
+          "line_id": "r2_l003",
+          "crop_path": "D:\\Project\\Image_to_text\\test_output\\page_0047_crop\\cropped_lines\\r2_l003_chart.jpg"
+        },
+        {
+          "line_id": "r2_l004",
+          "crop_path": "D:\\Project\\Image_to_text\\test_output\\page_0047_crop\\cropped_lines\\r2_l004_chart.jpg"
+        },
+        {
+          "line_id": "r2_l005",
+          "crop_path": "D:\\Project\\Image_to_text\\test_output\\page_0047_crop\\cropped_lines\\r2_l005_chart.jpg"
+        },
+        {
+          "line_id": "r2_l006",
+          "crop_path": "D:\\Project\\Image_to_text\\test_output\\page_0047_crop\\cropped_lines\\r2_l006_chart.jpg"
+        },
+        {
+          "line_id": "r2_l007",
+          "crop_path": "D:\\Project\\Image_to_text\\test_output\\page_0047_crop\\cropped_lines\\r2_l007_chart.jpg"
+        }
+      ]
+    },
+    {
+      "block_id": 3,
+      "block_order": null,
+      "block_label": "figure_title",
+      "block_content": "Hình 7.10",
+      "is_formula": false,
+      "is_table": false,
+      "lines": [
+        {
+          "line_id": "r3_l000",
+          "crop_path": "D:\\Project\\Image_to_text\\test_output\\page_0047_crop\\cropped_lines\\r3_l000_figure_title.jpg"
+        }
+      ]
+    },
+    {
+      "block_id": 13,
+      "block_order": null,
+      "block_label": "image",
+      "block_content": "",
+      "is_formula": false,
+      "is_table": false,
+      "lines": []
+    },
+    {
+      "block_id": 14,
+      "block_order": null,
+      "block_label": "figure_title",
+      "block_content": "René Descartes (1596 1650)",
+      "is_formula": false,
+      "is_table": false,
+      "lines": [
+        {
+          "line_id": "r14_l000",
+          "crop_path": "D:\\Project\\Image_to_text\\test_output\\page_0047_crop\\cropped_lines\\r14_l000_figure_title.jpg"
+        },
+        {
+          "line_id": "r14_l001",
+          "crop_path": "D:\\Project\\Image_to_text\\test_output\\page_0047_crop\\cropped_lines\\r14_l001_figure_title.jpg"
+        }
+      ]
+    },
+    {
+      "block_id": 16,
+      "block_order": null,
+      "block_label": "number",
+      "block_content": "46",
+      "is_formula": false,
+      "is_table": false,
+      "lines": [
+        {
+          "line_id": "r16_l000",
+          "crop_path": "D:\\Project\\Image_to_text\\test_output\\page_0047_crop\\cropped_lines\\r16_l000_number.jpg"
+        }
+      ]
+    }
+  ],
+  "tables": [
+    {
+      "table_id": 0,
+      "rows": 0,
+      "cols": 0,
+      "cells": [],
+      "error": "No cells found"
+    }
+  ],
+  "unassigned": []
+}

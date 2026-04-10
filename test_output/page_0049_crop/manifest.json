@@ -1,0 +1,565 @@
+{
+  "source_image": "D:\\Project\\Image_to_text\\table_input\\page_0049.png",
+  "pp_json": "D:\\Project\\Image_to_text\\test_output\\page_0049_crop\\page_0049_res.json",
+  "regions": [
+    {
+      "block_id": 1,
+      "block_order": 1,
+      "block_label": "text",
+      "block_content": "Trong các hàm s sau, nhng hàm s nào là hàm s bâc nht?",
+      "is_formula": false,
+      "is_table": false,
+      "lines": [
+        {
+          "line_id": "r1_l000",
+          "crop_path": "D:\\Project\\Image_to_text\\test_output\\page_0049_crop\\cropped_lines\\r1_l000_text.jpg"
+        }
+      ]
+    },
+    {
+      "block_id": 2,
+      "block_order": 2,
+      "block_label": "formula",
+      "block_content": "{\\tt a})y=3x-2;\\qquad{\\tt b})y=-2x;\\qquad{\\tt c})y=2x^{2}+3;\\qquad{\\tt d})y=3(x-1);\\qquad{\\tt e})y=0x+1.",
+      "is_formula": true,
+      "is_table": false,
+      "lines": [
+        {
+          "line_id": "r2_l000",
+          "crop_path": "D:\\Project\\Image_to_text\\test_output\\page_0049_crop\\cropped_lines\\r2_l000_formula.jpg"
+        }
+      ]
+    },
+    {
+      "block_id": 3,
+      "block_order": 3,
+      "block_label": "text",
+      "block_content": "Ví d 2Cho hàm s bc nht_$y=-2x+5$ .",
+      "is_formula": false,
+      "is_table": false,
+      "lines": [
+        {
+          "line_id": "r3_l000",
+          "crop_path": "D:\\Project\\Image_to_text\\test_output\\page_0049_crop\\cropped_lines\\r3_l000_text.jpg"
+        },
+        {
+          "line_id": "r3_l001",
+          "crop_path": "D:\\Project\\Image_to_text\\test_output\\page_0049_crop\\cropped_lines\\r3_l001_text.jpg"
+        },
+        {
+          "line_id": "r3_l002",
+          "crop_path": "D:\\Project\\Image_to_text\\test_output\\page_0049_crop\\cropped_lines\\r3_l002_text.jpg"
+        },
+        {
+          "line_id": "r3_l003",
+          "crop_path": "D:\\Project\\Image_to_text\\test_output\\page_0049_crop\\cropped_lines\\r3_l003_text.jpg"
+        }
+      ]
+    },
+    {
+      "block_id": 4,
+      "block_order": 4,
+      "block_label": "text",
+      "block_content": "a) Hoàn thành bng giá tr sau:",
+      "is_formula": false,
+      "is_table": false,
+      "lines": [
+        {
+          "line_id": "r4_l000",
+          "crop_path": "D:\\Project\\Image_to_text\\test_output\\page_0049_crop\\cropped_lines\\r4_l000_text.jpg"
+        }
+      ]
+    },
+    {
+      "block_id": 6,
+      "block_order": 5,
+      "block_label": "text",
+      "block_content": "b) Tìm x sao cho_$y=12$ ",
+      "is_formula": false,
+      "is_table": false,
+      "lines": [
+        {
+          "line_id": "r6_l000",
+          "crop_path": "D:\\Project\\Image_to_text\\test_output\\page_0049_crop\\cropped_lines\\r6_l000_text.jpg"
+        },
+        {
+          "line_id": "r6_l001",
+          "crop_path": "D:\\Project\\Image_to_text\\test_output\\page_0049_crop\\cropped_lines\\r6_l001_text.jpg"
+        }
+      ]
+    },
+    {
+      "block_id": 7,
+      "block_order": 6,
+      "block_label": "text",
+      "block_content": "Gii ",
+      "is_formula": false,
+      "is_table": false,
+      "lines": [
+        {
+          "line_id": "r7_l000",
+          "crop_path": "D:\\Project\\Image_to_text\\test_output\\page_0049_crop\\cropped_lines\\r7_l000_text.jpg"
+        }
+      ]
+    },
+    {
+      "block_id": 8,
+      "block_order": 7,
+      "block_label": "text",
+      "block_content": "a) Ta có bng giá tr sau:",
+      "is_formula": false,
+      "is_table": false,
+      "lines": [
+        {
+          "line_id": "r8_l000",
+          "crop_path": "D:\\Project\\Image_to_text\\test_output\\page_0049_crop\\cropped_lines\\r8_l000_text.jpg"
+        }
+      ]
+    },
+    {
+      "block_id": 10,
+      "block_order": 8,
+      "block_label": "text",
+      "block_content": "b) Ta phi tìm x sao cho_$y=12$ , túc $-2x+5=12\\ \\mathrm{h}\\ \\mathrm{ay}-2x=7$ -$-2x+5=12\\ \\mathrm{h}\\ \\mathrm{ay}-2x=7$ , suy ra $x=-\\frac{7}{2}$ ",
+      "is_formula": false,
+      "is_table": false,
+      "lines": [
+        {
+          "line_id": "r10_l000",
+          "crop_path": "D:\\Project\\Image_to_text\\test_output\\page_0049_crop\\cropped_lines\\r10_l000_text.jpg"
+        },
+        {
+          "line_id": "r10_l001",
+          "crop_path": "D:\\Project\\Image_to_text\\test_output\\page_0049_crop\\cropped_lines\\r10_l001_text.jpg"
+        },
+        {
+          "line_id": "r10_l002",
+          "crop_path": "D:\\Project\\Image_to_text\\test_output\\page_0049_crop\\cropped_lines\\r10_l002_text.jpg"
+        },
+        {
+          "line_id": "r10_l003",
+          "crop_path": "D:\\Project\\Image_to_text\\test_output\\page_0049_crop\\cropped_lines\\r10_l003_text.jpg"
+        },
+        {
+          "line_id": "r10_l004",
+          "crop_path": "D:\\Project\\Image_to_text\\test_output\\page_0049_crop\\cropped_lines\\r10_l004_text.jpg"
+        },
+        {
+          "line_id": "r10_l005",
+          "crop_path": "D:\\Project\\Image_to_text\\test_output\\page_0049_crop\\cropped_lines\\r10_l005_text.jpg"
+        },
+        {
+          "line_id": "r10_l006",
+          "crop_path": "D:\\Project\\Image_to_text\\test_output\\page_0049_crop\\cropped_lines\\r10_l006_text.jpg"
+        }
+      ]
+    },
+    {
+      "block_id": 11,
+      "block_order": 9,
+      "block_label": "paragraph_title",
+      "block_content": "Vn dng ",
+      "is_formula": false,
+      "is_table": false,
+      "lines": [
+        {
+          "line_id": "r11_l000",
+          "crop_path": "D:\\Project\\Image_to_text\\test_output\\page_0049_crop\\cropped_lines\\r11_l000_paragraph_title.jpg"
+        }
+      ]
+    },
+    {
+      "block_id": 12,
+      "block_order": 10,
+      "block_label": "text",
+      "block_content": "Trong h đo lưng $\\mathrm{A n h-M\\tilde{y}}$ , quãng đưng thưng đưc đo bng dm (mile) và 1 dm bng khong 1,609km.\n",
+      "is_formula": false,
+      "is_table": false,
+      "lines": [
+        {
+          "line_id": "r12_l000",
+          "crop_path": "D:\\Project\\Image_to_text\\test_output\\page_0049_crop\\cropped_lines\\r12_l000_text.jpg"
+        },
+        {
+          "line_id": "r12_l001",
+          "crop_path": "D:\\Project\\Image_to_text\\test_output\\page_0049_crop\\cropped_lines\\r12_l001_text.jpg"
+        },
+        {
+          "line_id": "r12_l002",
+          "crop_path": "D:\\Project\\Image_to_text\\test_output\\page_0049_crop\\cropped_lines\\r12_l002_text.jpg"
+        },
+        {
+          "line_id": "r12_l003",
+          "crop_path": "D:\\Project\\Image_to_text\\test_output\\page_0049_crop\\cropped_lines\\r12_l003_text.jpg"
+        }
+      ]
+    },
+    {
+      "block_id": 13,
+      "block_order": 11,
+      "block_label": "text",
+      "block_content": "a) Vit công thc đ chuyn đi x km sang y dm. Công thctính y theo x này có phi là mt hàm s bc nht cax không?\n",
+      "is_formula": false,
+      "is_table": false,
+      "lines": [
+        {
+          "line_id": "r13_l000",
+          "crop_path": "D:\\Project\\Image_to_text\\test_output\\page_0049_crop\\cropped_lines\\r13_l000_text.jpg"
+        },
+        {
+          "line_id": "r13_l001",
+          "crop_path": "D:\\Project\\Image_to_text\\test_output\\page_0049_crop\\cropped_lines\\r13_l001_text.jpg"
+        }
+      ]
+    },
+    {
+      "block_id": 14,
+      "block_order": 12,
+      "block_label": "text",
+      "block_content": "b) Mt ô tô chy vi vn tc 55 dm/gi trên mt qung đưng có hn ch tc đti đa là 80 km/h. Hi ô tô đó có vi phm lut giao thông không?",
+      "is_formula": false,
+      "is_table": false,
+      "lines": [
+        {
+          "line_id": "r14_l000",
+          "crop_path": "D:\\Project\\Image_to_text\\test_output\\page_0049_crop\\cropped_lines\\r14_l000_text.jpg"
+        },
+        {
+          "line_id": "r14_l001",
+          "crop_path": "D:\\Project\\Image_to_text\\test_output\\page_0049_crop\\cropped_lines\\r14_l001_text.jpg"
+        }
+      ]
+    },
+    {
+      "block_id": 15,
+      "block_order": 13,
+      "block_label": "paragraph_title",
+      "block_content": "Tranh lun ",
+      "is_formula": false,
+      "is_table": false,
+      "lines": [
+        {
+          "line_id": "r15_l000",
+          "crop_path": "D:\\Project\\Image_to_text\\test_output\\page_0049_crop\\cropped_lines\\r15_l000_paragraph_title.jpg"
+        }
+      ]
+    },
+    {
+      "block_id": 16,
+      "block_order": 14,
+      "block_label": "formula",
+      "block_content": "y=\\frac{x+1}{2}",
+      "is_formula": true,
+      "is_table": false,
+      "lines": [
+        {
+          "line_id": "r16_l000",
+          "crop_path": "D:\\Project\\Image_to_text\\test_output\\page_0049_crop\\cropped_lines\\r16_l000_formula.jpg"
+        }
+      ]
+    },
+    {
+      "block_id": 17,
+      "block_order": 15,
+      "block_label": "text",
+      "block_content": "Theo em, Vuông và Tròn ai nói đúng? Vì sao?",
+      "is_formula": false,
+      "is_table": false,
+      "lines": [
+        {
+          "line_id": "r17_l000",
+          "crop_path": "D:\\Project\\Image_to_text\\test_output\\page_0049_crop\\cropped_lines\\r17_l000_text.jpg"
+        }
+      ]
+    },
+    {
+      "block_id": 18,
+      "block_order": 16,
+      "block_label": "paragraph_title",
+      "block_content": "2 f Đ TH CA HM S BC NHT ",
+      "is_formula": false,
+      "is_table": false,
+      "lines": [
+        {
+          "line_id": "r18_l000",
+          "crop_path": "D:\\Project\\Image_to_text\\test_output\\page_0049_crop\\cropped_lines\\r18_l000_paragraph_title.jpg"
+        },
+        {
+          "line_id": "r18_l001",
+          "crop_path": "D:\\Project\\Image_to_text\\test_output\\page_0049_crop\\cropped_lines\\r18_l001_paragraph_title.jpg"
+        }
+      ]
+    },
+    {
+      "block_id": 19,
+      "block_order": 17,
+      "block_label": "paragraph_title",
+      "block_content": "Nhn bit đ th ca hàm s bc nht ",
+      "is_formula": false,
+      "is_table": false,
+      "lines": [
+        {
+          "line_id": "r19_l000",
+          "crop_path": "D:\\Project\\Image_to_text\\test_output\\page_0049_crop\\cropped_lines\\r19_l000_paragraph_title.jpg"
+        }
+      ]
+    },
+    {
+      "block_id": 20,
+      "block_order": 18,
+      "block_label": "text",
+      "block_content": "Cho hàm s bc nht $y=2x-1$ ",
+      "is_formula": false,
+      "is_table": false,
+      "lines": [
+        {
+          "line_id": "r20_l000",
+          "crop_path": "D:\\Project\\Image_to_text\\test_output\\page_0049_crop\\cropped_lines\\r20_l000_text.jpg"
+        },
+        {
+          "line_id": "r20_l001",
+          "crop_path": "D:\\Project\\Image_to_text\\test_output\\page_0049_crop\\cropped_lines\\r20_l001_text.jpg"
+        }
+      ]
+    },
+    {
+      "block_id": 21,
+      "block_order": 19,
+      "block_label": "text",
+      "block_content": "HD4Hoàn thành bng giá tr sau vào v:",
+      "is_formula": false,
+      "is_table": false,
+      "lines": [
+        {
+          "line_id": "r21_l000",
+          "crop_path": "D:\\Project\\Image_to_text\\test_output\\page_0049_crop\\cropped_lines\\r21_l000_text.jpg"
+        },
+        {
+          "line_id": "r21_l001",
+          "crop_path": "D:\\Project\\Image_to_text\\test_output\\page_0049_crop\\cropped_lines\\r21_l001_text.jpg"
+        }
+      ]
+    },
+    {
+      "block_id": 0,
+      "block_order": null,
+      "block_label": "header",
+      "block_content": "?",
+      "is_formula": false,
+      "is_table": false,
+      "lines": []
+    },
+    {
+      "block_id": 5,
+      "block_order": null,
+      "block_label": "table",
+      "block_content": "<html><body><table><tr><td>X</td><td>-2</td><td>-1</td><td>0</td><td>1</td><td>2</td></tr><tr><td>$y=-2x+5$</td><td>?</td><td>?</td><td>?</td><td>?</td><td>?</td></tr></table></body></html>",
+      "is_formula": false,
+      "is_table": true,
+      "lines": [
+        {
+          "line_id": "r5_l000",
+          "crop_path": "D:\\Project\\Image_to_text\\test_output\\page_0049_crop\\cropped_lines\\r5_l000_table.jpg"
+        },
+        {
+          "line_id": "r5_l001",
+          "crop_path": "D:\\Project\\Image_to_text\\test_output\\page_0049_crop\\cropped_lines\\r5_l001_table.jpg"
+        },
+        {
+          "line_id": "r5_l002",
+          "crop_path": "D:\\Project\\Image_to_text\\test_output\\page_0049_crop\\cropped_lines\\r5_l002_table.jpg"
+        },
+        {
+          "line_id": "r5_l003",
+          "crop_path": "D:\\Project\\Image_to_text\\test_output\\page_0049_crop\\cropped_lines\\r5_l003_table.jpg"
+        },
+        {
+          "line_id": "r5_l004",
+          "crop_path": "D:\\Project\\Image_to_text\\test_output\\page_0049_crop\\cropped_lines\\r5_l004_table.jpg"
+        },
+        {
+          "line_id": "r5_l005",
+          "crop_path": "D:\\Project\\Image_to_text\\test_output\\page_0049_crop\\cropped_lines\\r5_l005_table.jpg"
+        },
+        {
+          "line_id": "r5_l006",
+          "crop_path": "D:\\Project\\Image_to_text\\test_output\\page_0049_crop\\cropped_lines\\r5_l006_table.jpg"
+        },
+        {
+          "line_id": "r5_l007",
+          "crop_path": "D:\\Project\\Image_to_text\\test_output\\page_0049_crop\\cropped_lines\\r5_l007_table.jpg"
+        },
+        {
+          "line_id": "r5_l008",
+          "crop_path": "D:\\Project\\Image_to_text\\test_output\\page_0049_crop\\cropped_lines\\r5_l008_table.jpg"
+        },
+        {
+          "line_id": "r5_l009",
+          "crop_path": "D:\\Project\\Image_to_text\\test_output\\page_0049_crop\\cropped_lines\\r5_l009_table.jpg"
+        },
+        {
+          "line_id": "r5_l010",
+          "crop_path": "D:\\Project\\Image_to_text\\test_output\\page_0049_crop\\cropped_lines\\r5_l010_table.jpg"
+        },
+        {
+          "line_id": "r5_l011",
+          "crop_path": "D:\\Project\\Image_to_text\\test_output\\page_0049_crop\\cropped_lines\\r5_l011_table.jpg"
+        }
+      ]
+    },
+    {
+      "block_id": 9,
+      "block_order": null,
+      "block_label": "table",
+      "block_content": "<html><body><table><tr><td>X</td><td>-2</td><td>-1</td><td>0</td><td>1</td><td>2</td></tr><tr><td>$y=-2x+5$</td><td>9</td><td>7</td><td>5</td><td>3</td><td>1</td></tr></table></body></html>",
+      "is_formula": false,
+      "is_table": true,
+      "lines": [
+        {
+          "line_id": "r9_l000",
+          "crop_path": "D:\\Project\\Image_to_text\\test_output\\page_0049_crop\\cropped_lines\\r9_l000_table.jpg"
+        },
+        {
+          "line_id": "r9_l001",
+          "crop_path": "D:\\Project\\Image_to_text\\test_output\\page_0049_crop\\cropped_lines\\r9_l001_table.jpg"
+        },
+        {
+          "line_id": "r9_l002",
+          "crop_path": "D:\\Project\\Image_to_text\\test_output\\page_0049_crop\\cropped_lines\\r9_l002_table.jpg"
+        },
+        {
+          "line_id": "r9_l003",
+          "crop_path": "D:\\Project\\Image_to_text\\test_output\\page_0049_crop\\cropped_lines\\r9_l003_table.jpg"
+        },
+        {
+          "line_id": "r9_l004",
+          "crop_path": "D:\\Project\\Image_to_text\\test_output\\page_0049_crop\\cropped_lines\\r9_l004_table.jpg"
+        },
+        {
+          "line_id": "r9_l005",
+          "crop_path": "D:\\Project\\Image_to_text\\test_output\\page_0049_crop\\cropped_lines\\r9_l005_table.jpg"
+        },
+        {
+          "line_id": "r9_l006",
+          "crop_path": "D:\\Project\\Image_to_text\\test_output\\page_0049_crop\\cropped_lines\\r9_l006_table.jpg"
+        },
+        {
+          "line_id": "r9_l007",
+          "crop_path": "D:\\Project\\Image_to_text\\test_output\\page_0049_crop\\cropped_lines\\r9_l007_table.jpg"
+        },
+        {
+          "line_id": "r9_l008",
+          "crop_path": "D:\\Project\\Image_to_text\\test_output\\page_0049_crop\\cropped_lines\\r9_l008_table.jpg"
+        },
+        {
+          "line_id": "r9_l009",
+          "crop_path": "D:\\Project\\Image_to_text\\test_output\\page_0049_crop\\cropped_lines\\r9_l009_table.jpg"
+        },
+        {
+          "line_id": "r9_l010",
+          "crop_path": "D:\\Project\\Image_to_text\\test_output\\page_0049_crop\\cropped_lines\\r9_l010_table.jpg"
+        },
+        {
+          "line_id": "r9_l011",
+          "crop_path": "D:\\Project\\Image_to_text\\test_output\\page_0049_crop\\cropped_lines\\r9_l011_table.jpg"
+        }
+      ]
+    },
+    {
+      "block_id": 22,
+      "block_order": null,
+      "block_label": "table",
+      "block_content": "<html><body><table><tr><td>X</td><td>-2</td><td>-1</td><td>o</td><td>1</td><td>2</td></tr><tr><td>$y=2x-1$</td><td>?</td><td>?</td><td>?</td><td>?</td><td>?</td></tr></table></body></html>",
+      "is_formula": false,
+      "is_table": true,
+      "lines": [
+        {
+          "line_id": "r22_l000",
+          "crop_path": "D:\\Project\\Image_to_text\\test_output\\page_0049_crop\\cropped_lines\\r22_l000_table.jpg"
+        },
+        {
+          "line_id": "r22_l001",
+          "crop_path": "D:\\Project\\Image_to_text\\test_output\\page_0049_crop\\cropped_lines\\r22_l001_table.jpg"
+        },
+        {
+          "line_id": "r22_l002",
+          "crop_path": "D:\\Project\\Image_to_text\\test_output\\page_0049_crop\\cropped_lines\\r22_l002_table.jpg"
+        },
+        {
+          "line_id": "r22_l003",
+          "crop_path": "D:\\Project\\Image_to_text\\test_output\\page_0049_crop\\cropped_lines\\r22_l003_table.jpg"
+        },
+        {
+          "line_id": "r22_l004",
+          "crop_path": "D:\\Project\\Image_to_text\\test_output\\page_0049_crop\\cropped_lines\\r22_l004_table.jpg"
+        },
+        {
+          "line_id": "r22_l005",
+          "crop_path": "D:\\Project\\Image_to_text\\test_output\\page_0049_crop\\cropped_lines\\r22_l005_table.jpg"
+        },
+        {
+          "line_id": "r22_l006",
+          "crop_path": "D:\\Project\\Image_to_text\\test_output\\page_0049_crop\\cropped_lines\\r22_l006_table.jpg"
+        },
+        {
+          "line_id": "r22_l007",
+          "crop_path": "D:\\Project\\Image_to_text\\test_output\\page_0049_crop\\cropped_lines\\r22_l007_table.jpg"
+        },
+        {
+          "line_id": "r22_l008",
+          "crop_path": "D:\\Project\\Image_to_text\\test_output\\page_0049_crop\\cropped_lines\\r22_l008_table.jpg"
+        },
+        {
+          "line_id": "r22_l009",
+          "crop_path": "D:\\Project\\Image_to_text\\test_output\\page_0049_crop\\cropped_lines\\r22_l009_table.jpg"
+        },
+        {
+          "line_id": "r22_l010",
+          "crop_path": "D:\\Project\\Image_to_text\\test_output\\page_0049_crop\\cropped_lines\\r22_l010_table.jpg"
+        },
+        {
+          "line_id": "r22_l011",
+          "crop_path": "D:\\Project\\Image_to_text\\test_output\\page_0049_crop\\cropped_lines\\r22_l011_table.jpg"
+        }
+      ]
+    },
+    {
+      "block_id": 23,
+      "block_order": null,
+      "block_label": "number",
+      "block_content": "48",
+      "is_formula": false,
+      "is_table": false,
+      "lines": [
+        {
+          "line_id": "r23_l000",
+          "crop_path": "D:\\Project\\Image_to_text\\test_output\\page_0049_crop\\cropped_lines\\r23_l000_number.jpg"
+        }
+      ]
+    }
+  ],
+  "tables": [
+    {
+      "table_id": 5,
+      "rows": 0,
+      "cols": 0,
+      "cells": [],
+      "error": "No cells found"
+    },
+    {
+      "table_id": 9,
+      "rows": 0,
+      "cols": 0,
+      "cells": [],
+      "error": "No cells found"
+    },
+    {
+      "table_id": 22,
+      "rows": 0,
+      "cols": 0,
+      "cells": [],
+      "error": "No cells found"
+    }
+  ],
+  "unassigned": []
+}

@@ -1,0 +1,3702 @@
+{
+    "input_path": "D:\\Project\\Image_to_text\\input\\page_0110.png",
+    "page_index": null,
+    "page_count": null,
+    "width": 1200,
+    "height": 1685,
+    "model_settings": {
+        "use_doc_preprocessor": true,
+        "use_seal_recognition": false,
+        "use_table_recognition": true,
+        "use_formula_recognition": true,
+        "use_chart_recognition": false,
+        "use_region_detection": true,
+        "format_block_content": false,
+        "markdown_ignore_labels": [
+            "number",
+            "footnote",
+            "header",
+            "header_image",
+            "footer",
+            "footer_image",
+            "aside_text"
+        ]
+    },
+    "parsing_res_list": [
+        {
+            "block_label": "text",
+            "block_content": "Do đó$\\frac{AB}{BC}=\\frac{BH}{AB},\\quad\\text{hay}AB^{2}=BH\\cdot BC$ . Tương t $AC^{2}=CH\\cdot BC$ ",
+            "block_bbox": [
+                102,
+                114,
+                845,
+                173
+            ],
+            "block_id": 0,
+            "block_order": 1
+        },
+        {
+            "block_label": "text",
+            "block_content": "b) Tam giác AHB vuông ti H và tam giác CHA vuông ti H có:",
+            "block_bbox": [
+                102,
+                186,
+                843,
+                214
+            ],
+            "block_id": 1,
+            "block_order": 2
+        },
+        {
+            "block_label": "formula",
+            "block_content": "\\widehat{ABH}=\\widehat{ABC}=90^{\\circ}-\\widehat{ACB}=90^{\\circ}-\\widehat{ACH}=\\widehat{CAH}.",
+            "block_bbox": [
+                324,
+                236,
+                836,
+                264
+            ],
+            "block_id": 2,
+            "block_order": 3
+        },
+        {
+            "block_label": "text",
+            "block_content": "Vy ΔAHB ς ΔCHA (mt góc nhn bng nhau). Do đó$\\frac{AH}{CH}=\\frac{HB}{HA},\\quad\\text{hay}AH^{2}=BH\\cdot CH$ ",
+            "block_bbox": [
+                102,
+                286,
+                1096,
+                344
+            ],
+            "block_id": 3,
+            "block_order": 4
+        },
+        {
+            "block_label": "text",
+            "block_content": "c) Vì ΔAHB ε ΔCHA nên $\\frac{HB}{AB}=\\frac{HA}{CA}\\quad\\forall\\widehat{HBA}=\\widehat{HAC}.$ ",
+            "block_bbox": [
+                102,
+                350,
+                705,
+                410
+            ],
+            "block_id": 4,
+            "block_order": 5
+        },
+        {
+            "block_label": "text",
+            "block_content": "Hai tam giác ANB và CMA có:$\\frac{NB}{AB}=\\frac{HB}{2AB}=\\frac{HA}{2CA}=\\frac{AM}{CA},$ ",
+            "block_bbox": [
+                102,
+                422,
+                759,
+                482
+            ],
+            "block_id": 5,
+            "block_order": 6
+        },
+        {
+            "block_label": "formula",
+            "block_content": "\\widehat{NBA}=\\widehat{HBA}=\\widehat{HAC}=\\widehat{MAC}.",
+            "block_bbox": [
+                461,
+                501,
+                765,
+                528
+            ],
+            "block_id": 6,
+            "block_order": 7
+        },
+        {
+            "block_label": "text",
+            "block_content": "Vy ∆ANB ∞ ∆CMA (c.g.c).",
+            "block_bbox": [
+                103,
+                547,
+                433,
+                573
+            ],
+            "block_id": 7,
+            "block_order": 8
+        },
+        {
+            "block_label": "text",
+            "block_content": "Nhn xét. Cho ΔABC vuông ti A có đưng cao AH vi $B C=a$ $AC=b,AB=c,BH=b'$ $CH=c',AH=h$ . Theo chúng minh câu a và câu b ca Ví d 2 ta suy ra $b^{2}=a b^{\\prime}$ \n$c^{2}=a c^{\\prime};\\;h^{2}=b^{\\prime}c^{\\prime}.$ \n",
+            "block_bbox": [
+                73,
+                606,
+                1101,
+                700
+            ],
+            "block_id": 8,
+            "block_order": 9
+        },
+        {
+            "block_label": "paragraph_title",
+            "block_content": "BÀI TP ",
+            "block_bbox": [
+                108,
+                734,
+                205,
+                760
+            ],
+            "block_id": 9,
+            "block_order": 10
+        },
+        {
+            "block_label": "text",
+            "block_content": "9.32. Cho tam giác ABC vuông ti A và có đưng cao AH. Bit rng $BH=16cm$ \n$CH=9cm$ \n",
+            "block_bbox": [
+                73,
+                792,
+                1098,
+                850
+            ],
+            "block_id": 10,
+            "block_order": 11
+        },
+        {
+            "block_label": "text",
+            "block_content": "a) Tính đ dài đon thng AH.",
+            "block_bbox": [
+                103,
+                870,
+                471,
+                897
+            ],
+            "block_id": 11,
+            "block_order": 12
+        },
+        {
+            "block_label": "text",
+            "block_content": "b) Tính đ dài các đon thng AB và AC.",
+            "block_bbox": [
+                103,
+                915,
+                600,
+                941
+            ],
+            "block_id": 12,
+            "block_order": 13
+        },
+        {
+            "block_label": "text",
+            "block_content": "9.33. Cho tam giác $ABC\\cot AB=6\\ cm,\\ AC=8\\ cm,\\ BC=10\\ cm$ 1. Cho đim M nm trên cnh BC sao cho $BM=4cm.V\\tilde{e}$ đưng thng MN vuông góc vi AC ti N và đưng thng MP vuông góc vi AB tiP.G \n",
+            "block_bbox": [
+                73,
+                959,
+                1100,
+                1054
+            ],
+            "block_id": 13,
+            "block_order": 14
+        },
+        {
+            "block_label": "text",
+            "block_content": "a) Chúng minh rng ΔBMP c ΔMCN.",
+            "block_bbox": [
+                103,
+                1071,
+                545,
+                1097
+            ],
+            "block_id": 14,
+            "block_order": 15
+        },
+        {
+            "block_label": "text",
+            "block_content": "b) Tính đ dài đon thng AM.",
+            "block_bbox": [
+                104,
+                1117,
+                466,
+                1144
+            ],
+            "block_id": 15,
+            "block_order": 16
+        },
+        {
+            "block_label": "text",
+            "block_content": "9.34. Trong Hình 9.75, cho AH, HE, HF ln lưt là các đưng cao ca các tam giác ABC, AHB,$A H C$ ",
+            "block_bbox": [
+                73,
+                1164,
+                753,
+                1227
+            ],
+            "block_id": 16,
+            "block_order": 17
+        },
+        {
+            "block_label": "text",
+            "block_content": "Chúng minh rng:",
+            "block_bbox": [
+                104,
+                1241,
+                326,
+                1268
+            ],
+            "block_id": 17,
+            "block_order": 18
+        },
+        {
+            "block_label": "text",
+            "block_content": "a) ΔAEH $\\Delta A H B;$ b)$\\scriptstyle\\Delta A F H\\curvearrowright\\Delta A H C;$ ",
+            "block_bbox": [
+                102,
+                1287,
+                660,
+                1313
+            ],
+            "block_id": 18,
+            "block_order": 19
+        },
+        {
+            "block_label": "text",
+            "block_content": "c) ΔAFE ∞ ∆ABC.",
+            "block_bbox": [
+                104,
+                1333,
+                319,
+                1358
+            ],
+            "block_id": 19,
+            "block_order": 20
+        },
+        {
+            "block_label": "image",
+            "block_content": "A \n\nF \nE \n\nB C \nH \n\n",
+            "block_bbox": [
+                775,
+                1105,
+                1100,
+                1318
+            ],
+            "block_id": 20,
+            "block_order": null
+        },
+        {
+            "block_label": "figure_title",
+            "block_content": "Hình 9.75",
+            "block_bbox": [
+                893,
+                1335,
+                981,
+                1354
+            ],
+            "block_id": 21,
+            "block_order": null
+        },
+        {
+            "block_label": "text",
+            "block_content": "9.35. Cho tam giác ABC vuông ti A có đưng cao AH. Cho M và N ln lưt là trung đim ca AB và AC. Chúng minh ΔHBM ς ΔHAN.\n",
+            "block_bbox": [
+                72,
+                1377,
+                1099,
+                1435
+            ],
+            "block_id": 22,
+            "block_order": 21
+        },
+        {
+            "block_label": "text",
+            "block_content": "9.36. Vào gn bui trưa, khi bóng bn An dài 60 cm thì bóng ct c dài 3 m.",
+            "block_bbox": [
+                72,
+                1456,
+                964,
+                1482
+            ],
+            "block_id": 23,
+            "block_order": 22
+        },
+        {
+            "block_label": "text",
+            "block_content": "a) Bit răng bn An cao 1,4 m. Hi ct c cao bao nhiêu mét?",
+            "block_bbox": [
+                102,
+                1501,
+                838,
+                1527
+            ],
+            "block_id": 24,
+            "block_order": 23
+        },
+        {
+            "block_label": "text",
+            "block_content": "b) Vào bui chiu khi bóng bn An dài 3 m, hi bóng ct c dài bao nhiêu mét?",
+            "block_bbox": [
+                102,
+                1546,
+                1037,
+                1573
+            ],
+            "block_id": 25,
+            "block_order": 24
+        },
+        {
+            "block_label": "number",
+            "block_content": "109",
+            "block_bbox": [
+                1045,
+                1588,
+                1084,
+                1609
+            ],
+            "block_id": 26,
+            "block_order": null
+        }
+    ],
+    "doc_preprocessor_res": {
+        "input_path": null,
+        "page_index": null,
+        "model_settings": {
+            "use_doc_orientation_classify": false,
+            "use_doc_unwarping": false
+        },
+        "angle": -1
+    },
+    "layout_det_res": {
+        "input_path": null,
+        "page_index": null,
+        "boxes": [
+            {
+                "cls_id": 2,
+                "label": "text",
+                "score": 0.9712083339691162,
+                "coordinate": [
+                    73.34759521484375,
+                    959.73095703125,
+                    1100.136962890625,
+                    1054.4381103515625
+                ]
+            },
+            {
+                "cls_id": 1,
+                "label": "image",
+                "score": 0.9695950746536255,
+                "coordinate": [
+                    775.2838134765625,
+                    1105.0069580078125,
+                    1100.96923828125,
+                    1318.7303466796875
+                ]
+            },
+            {
+                "cls_id": 2,
+                "label": "text",
+                "score": 0.9691895842552185,
+                "coordinate": [
+                    72.2138671875,
+                    1377.496826171875,
+                    1099.8428955078125,
+                    1435.85107421875
+                ]
+            },
+            {
+                "cls_id": 2,
+                "label": "text",
+                "score": 0.9636111259460449,
+                "coordinate": [
+                    73.21044921875,
+                    792.5623779296875,
+                    1098.561767578125,
+                    850.9552001953125
+                ]
+            },
+            {
+                "cls_id": 2,
+                "label": "text",
+                "score": 0.9620850086212158,
+                "coordinate": [
+                    73.59027099609375,
+                    606.5606689453125,
+                    1101.39306640625,
+                    700.927978515625
+                ]
+            },
+            {
+                "cls_id": 2,
+                "label": "text",
+                "score": 0.9605872631072998,
+                "coordinate": [
+                    73.19290161132812,
+                    1164.4459228515625,
+                    753.582275390625,
+                    1227.2056884765625
+                ]
+            },
+            {
+                "cls_id": 2,
+                "label": "text",
+                "score": 0.9394855499267578,
+                "coordinate": [
+                    104.01896667480469,
+                    1117.7232666015625,
+                    466.814453125,
+                    1144.3514404296875
+                ]
+            },
+            {
+                "cls_id": 2,
+                "label": "text",
+                "score": 0.9389824271202087,
+                "coordinate": [
+                    102.73248291015625,
+                    114.29942321777344,
+                    845.3779907226562,
+                    173.33802795410156
+                ]
+            },
+            {
+                "cls_id": 2,
+                "label": "text",
+                "score": 0.9385605454444885,
+                "coordinate": [
+                    103.37226867675781,
+                    1071.733642578125,
+                    545.1410522460938,
+                    1097.983642578125
+                ]
+            },
+            {
+                "cls_id": 2,
+                "label": "text",
+                "score": 0.9380934238433838,
+                "coordinate": [
+                    103.63200378417969,
+                    915.166015625,
+                    600.3961791992188,
+                    941.32568359375
+                ]
+            },
+            {
+                "cls_id": 2,
+                "label": "text",
+                "score": 0.9354627728462219,
+                "coordinate": [
+                    102.6507568359375,
+                    186.39361572265625,
+                    843.8268432617188,
+                    214.18182373046875
+                ]
+            },
+            {
+                "cls_id": 2,
+                "label": "text",
+                "score": 0.9347190260887146,
+                "coordinate": [
+                    72.07339477539062,
+                    1456.2672119140625,
+                    964.6910400390625,
+                    1482.3084716796875
+                ]
+            },
+            {
+                "cls_id": 2,
+                "label": "text",
+                "score": 0.9345124363899231,
+                "coordinate": [
+                    102.2745361328125,
+                    1546.86181640625,
+                    1037.59375,
+                    1573.99609375
+                ]
+            },
+            {
+                "cls_id": 2,
+                "label": "text",
+                "score": 0.9339405298233032,
+                "coordinate": [
+                    102.176513671875,
+                    1501.136962890625,
+                    838.154296875,
+                    1527.001220703125
+                ]
+            },
+            {
+                "cls_id": 2,
+                "label": "text",
+                "score": 0.9317946434020996,
+                "coordinate": [
+                    103.41961669921875,
+                    870.7762451171875,
+                    471.45849609375,
+                    897.2086181640625
+                ]
+            },
+            {
+                "cls_id": 7,
+                "label": "formula",
+                "score": 0.9304336905479431,
+                "coordinate": [
+                    324.456787109375,
+                    236.54183959960938,
+                    836.544189453125,
+                    264.1671447753906
+                ]
+            },
+            {
+                "cls_id": 2,
+                "label": "text",
+                "score": 0.9301868081092834,
+                "coordinate": [
+                    102.20449829101562,
+                    422.11456298828125,
+                    759.872802734375,
+                    482.51995849609375
+                ]
+            },
+            {
+                "cls_id": 2,
+                "label": "text",
+                "score": 0.9278659820556641,
+                "coordinate": [
+                    102.05953979492188,
+                    286.38446044921875,
+                    1096.055419921875,
+                    344.06182861328125
+                ]
+            },
+            {
+                "cls_id": 2,
+                "label": "text",
+                "score": 0.926487922668457,
+                "coordinate": [
+                    103.99603271484375,
+                    547.095458984375,
+                    433.18963623046875,
+                    573.584716796875
+                ]
+            },
+            {
+                "cls_id": 7,
+                "label": "formula",
+                "score": 0.9175571799278259,
+                "coordinate": [
+                    461.227783203125,
+                    501.03546142578125,
+                    765.6678466796875,
+                    528.7595825195312
+                ]
+            },
+            {
+                "cls_id": 2,
+                "label": "text",
+                "score": 0.9072191119194031,
+                "coordinate": [
+                    104.20893859863281,
+                    1241.614501953125,
+                    326.23077392578125,
+                    1268.845947265625
+                ]
+            },
+            {
+                "cls_id": 7,
+                "label": "formula",
+                "score": 0.9010589122772217,
+                "coordinate": [
+                    470.0369873046875,
+                    422.1021728515625,
+                    753.5084228515625,
+                    482.68536376953125
+                ]
+            },
+            {
+                "cls_id": 2,
+                "label": "text",
+                "score": 0.8978844881057739,
+                "coordinate": [
+                    104.05335998535156,
+                    1333.414306640625,
+                    319.1324462890625,
+                    1358.181396484375
+                ]
+            },
+            {
+                "cls_id": 3,
+                "label": "number",
+                "score": 0.8946292996406555,
+                "coordinate": [
+                    1045.20849609375,
+                    1588.191650390625,
+                    1084.50048828125,
+                    1609.001708984375
+                ]
+            },
+            {
+                "cls_id": 0,
+                "label": "paragraph_title",
+                "score": 0.8877176642417908,
+                "coordinate": [
+                    108.28932189941406,
+                    734.543701171875,
+                    205.0505828857422,
+                    760.8424072265625
+                ]
+            },
+            {
+                "cls_id": 2,
+                "label": "text",
+                "score": 0.8871372938156128,
+                "coordinate": [
+                    102.3017578125,
+                    350.874755859375,
+                    705.8504638671875,
+                    410.77587890625
+                ]
+            },
+            {
+                "cls_id": 6,
+                "label": "figure_title",
+                "score": 0.8819406628608704,
+                "coordinate": [
+                    893.3548583984375,
+                    1335.349609375,
+                    981.8702392578125,
+                    1354.98388671875
+                ]
+            },
+            {
+                "cls_id": 2,
+                "label": "text",
+                "score": 0.825897753238678,
+                "coordinate": [
+                    102.93667602539062,
+                    1287.728271484375,
+                    660.2052001953125,
+                    1313.968505859375
+                ]
+            },
+            {
+                "cls_id": 7,
+                "label": "formula",
+                "score": 0.7902027368545532,
+                "coordinate": [
+                    663.557861328125,
+                    125.6484375,
+                    839.928955078125,
+                    152.31097412109375
+                ]
+            },
+            {
+                "cls_id": 7,
+                "label": "formula",
+                "score": 0.7756250500679016,
+                "coordinate": [
+                    997.2124633789062,
+                    640.2605590820312,
+                    1096.58203125,
+                    667.1206665039062
+                ]
+            },
+            {
+                "cls_id": 7,
+                "label": "formula",
+                "score": 0.7226229906082153,
+                "coordinate": [
+                    106.98074340820312,
+                    675.2825927734375,
+                    316.9046325683594,
+                    700.4591064453125
+                ]
+            },
+            {
+                "cls_id": 7,
+                "label": "formula",
+                "score": 0.7088625431060791,
+                "coordinate": [
+                    940.6153564453125,
+                    793.899169921875,
+                    1093.6998291015625,
+                    818.98583984375
+                ]
+            },
+            {
+                "cls_id": 7,
+                "label": "formula",
+                "score": 0.6494460701942444,
+                "coordinate": [
+                    108.99961853027344,
+                    827.0738525390625,
+                    237.3909454345703,
+                    850.1607666015625
+                ]
+            },
+            {
+                "cls_id": 7,
+                "label": "formula",
+                "score": 0.6155527830123901,
+                "coordinate": [
+                    722.9419555664062,
+                    608.8035888671875,
+                    806.4839477539062,
+                    632.078125
+                ]
+            },
+            {
+                "cls_id": 7,
+                "label": "formula",
+                "score": 0.5538454651832581,
+                "coordinate": [
+                    406.35052490234375,
+                    350.93341064453125,
+                    701.5012817382812,
+                    410.20343017578125
+                ]
+            },
+            {
+                "cls_id": 7,
+                "label": "formula",
+                "score": 0.5032441020011902,
+                "coordinate": [
+                    107.81299591064453,
+                    641.5975341796875,
+                    306.208740234375,
+                    666.292724609375
+                ]
+            },
+            {
+                "cls_id": 7,
+                "label": "formula",
+                "score": 0.4918738901615143,
+                "coordinate": [
+                    473.16217041015625,
+                    1289.1544189453125,
+                    658.1647338867188,
+                    1313.9835205078125
+                ]
+            },
+            {
+                "cls_id": 7,
+                "label": "formula",
+                "score": 0.4654543995857239,
+                "coordinate": [
+                    244.22300720214844,
+                    1289.04296875,
+                    321.0450439453125,
+                    1313.123779296875
+                ]
+            },
+            {
+                "cls_id": 7,
+                "label": "formula",
+                "score": 0.38018617033958435,
+                "coordinate": [
+                    185.55850219726562,
+                    114.93659973144531,
+                    540.600341796875,
+                    172.80116271972656
+                ]
+            },
+            {
+                "cls_id": 7,
+                "label": "formula",
+                "score": 0.3682989478111267,
+                "coordinate": [
+                    319.1092834472656,
+                    994.3102416992188,
+                    495.8061828613281,
+                    1019.5187377929688
+                ]
+            },
+            {
+                "cls_id": 7,
+                "label": "formula",
+                "score": 0.3583185374736786,
+                "coordinate": [
+                    743.541015625,
+                    285.83343505859375,
+                    1093.4832763671875,
+                    343.41888427734375
+                ]
+            },
+            {
+                "cls_id": 7,
+                "label": "formula",
+                "score": 0.3491370677947998,
+                "coordinate": [
+                    814.897705078125,
+                    607.588623046875,
+                    1097.7547607421875,
+                    632.8465576171875
+                ]
+            },
+            {
+                "cls_id": 7,
+                "label": "formula",
+                "score": 0.32458770275115967,
+                "coordinate": [
+                    307.345703125,
+                    961.54052734375,
+                    824.830078125,
+                    987.04150390625
+                ]
+            },
+            {
+                "cls_id": 7,
+                "label": "formula",
+                "score": 0.3102940022945404,
+                "coordinate": [
+                    594.6429443359375,
+                    1201.354736328125,
+                    655.0550537109375,
+                    1226.4453125
+                ]
+            }
+        ]
+    },
+    "overall_ocr_res": {
+        "input_path": null,
+        "page_index": null,
+        "model_settings": {
+            "use_doc_preprocessor": false,
+            "use_textline_orientation": true
+        },
+        "dt_polys": [
+            [
+                [
+                    105,
+                    123
+                ],
+                [
+                    186,
+                    123
+                ],
+                [
+                    186,
+                    156
+                ],
+                [
+                    105,
+                    156
+                ]
+            ],
+            [
+                [
+                    535,
+                    122
+                ],
+                [
+                    663,
+                    125
+                ],
+                [
+                    663,
+                    160
+                ],
+                [
+                    534,
+                    157
+                ]
+            ],
+            [
+                [
+                    105,
+                    185
+                ],
+                [
+                    845,
+                    185
+                ],
+                [
+                    845,
+                    218
+                ],
+                [
+                    105,
+                    218
+                ]
+            ],
+            [
+                [
+                    107,
+                    300
+                ],
+                [
+                    740,
+                    300
+                ],
+                [
+                    740,
+                    330
+                ],
+                [
+                    107,
+                    330
+                ]
+            ],
+            [
+                [
+                    108,
+                    366
+                ],
+                [
+                    402,
+                    366
+                ],
+                [
+                    402,
+                    395
+                ],
+                [
+                    108,
+                    395
+                ]
+            ],
+            [
+                [
+                    106,
+                    437
+                ],
+                [
+                    465,
+                    436
+                ],
+                [
+                    465,
+                    466
+                ],
+                [
+                    106,
+                    467
+                ]
+            ],
+            [
+                [
+                    104,
+                    542
+                ],
+                [
+                    434,
+                    545
+                ],
+                [
+                    434,
+                    578
+                ],
+                [
+                    104,
+                    576
+                ]
+            ],
+            [
+                [
+                    75,
+                    604
+                ],
+                [
+                    719,
+                    605
+                ],
+                [
+                    719,
+                    635
+                ],
+                [
+                    75,
+                    634
+                ]
+            ],
+            [
+                [
+                    303,
+                    640
+                ],
+                [
+                    993,
+                    642
+                ],
+                [
+                    993,
+                    672
+                ],
+                [
+                    303,
+                    670
+                ]
+            ],
+            [
+                [
+                    106,
+                    730
+                ],
+                [
+                    209,
+                    730
+                ],
+                [
+                    209,
+                    765
+                ],
+                [
+                    106,
+                    765
+                ]
+            ],
+            [
+                [
+                    74,
+                    791
+                ],
+                [
+                    931,
+                    790
+                ],
+                [
+                    931,
+                    821
+                ],
+                [
+                    74,
+                    822
+                ]
+            ],
+            [
+                [
+                    108,
+                    869
+                ],
+                [
+                    470,
+                    869
+                ],
+                [
+                    470,
+                    900
+                ],
+                [
+                    108,
+                    900
+                ]
+            ],
+            [
+                [
+                    105,
+                    914
+                ],
+                [
+                    600,
+                    913
+                ],
+                [
+                    600,
+                    944
+                ],
+                [
+                    105,
+                    945
+                ]
+            ],
+            [
+                [
+                    75,
+                    960
+                ],
+                [
+                    305,
+                    960
+                ],
+                [
+                    305,
+                    990
+                ],
+                [
+                    75,
+                    990
+                ]
+            ],
+            [
+                [
+                    820,
+                    958
+                ],
+                [
+                    1102,
+                    958
+                ],
+                [
+                    1102,
+                    988
+                ],
+                [
+                    820,
+                    988
+                ]
+            ],
+            [
+                [
+                    106,
+                    993
+                ],
+                [
+                    317,
+                    993
+                ],
+                [
+                    317,
+                    1023
+                ],
+                [
+                    106,
+                    1023
+                ]
+            ],
+            [
+                [
+                    491,
+                    992
+                ],
+                [
+                    1102,
+                    992
+                ],
+                [
+                    1102,
+                    1024
+                ],
+                [
+                    491,
+                    1024
+                ]
+            ],
+            [
+                [
+                    105,
+                    1024
+                ],
+                [
+                    543,
+                    1020
+                ],
+                [
+                    543,
+                    1053
+                ],
+                [
+                    105,
+                    1057
+                ]
+            ],
+            [
+                [
+                    106,
+                    1070
+                ],
+                [
+                    546,
+                    1069
+                ],
+                [
+                    546,
+                    1100
+                ],
+                [
+                    106,
+                    1101
+                ]
+            ],
+            [
+                [
+                    900,
+                    1108
+                ],
+                [
+                    917,
+                    1108
+                ],
+                [
+                    917,
+                    1129
+                ],
+                [
+                    900,
+                    1129
+                ]
+            ],
+            [
+                [
+                    105,
+                    1118
+                ],
+                [
+                    468,
+                    1116
+                ],
+                [
+                    468,
+                    1145
+                ],
+                [
+                    105,
+                    1148
+                ]
+            ],
+            [
+                [
+                    76,
+                    1165
+                ],
+                [
+                    755,
+                    1165
+                ],
+                [
+                    755,
+                    1192
+                ],
+                [
+                    76,
+                    1192
+                ]
+            ],
+            [
+                [
+                    998,
+                    1188
+                ],
+                [
+                    1017,
+                    1190
+                ],
+                [
+                    1014,
+                    1212
+                ],
+                [
+                    995,
+                    1209
+                ]
+            ],
+            [
+                [
+                    107,
+                    1201
+                ],
+                [
+                    588,
+                    1201
+                ],
+                [
+                    588,
+                    1228
+                ],
+                [
+                    107,
+                    1228
+                ]
+            ],
+            [
+                [
+                    812,
+                    1225
+                ],
+                [
+                    830,
+                    1225
+                ],
+                [
+                    830,
+                    1246
+                ],
+                [
+                    812,
+                    1246
+                ]
+            ],
+            [
+                [
+                    107,
+                    1240
+                ],
+                [
+                    327,
+                    1240
+                ],
+                [
+                    327,
+                    1271
+                ],
+                [
+                    107,
+                    1271
+                ]
+            ],
+            [
+                [
+                    103,
+                    1285
+                ],
+                [
+                    242,
+                    1282
+                ],
+                [
+                    243,
+                    1314
+                ],
+                [
+                    104,
+                    1317
+                ]
+            ],
+            [
+                [
+                    437,
+                    1283
+                ],
+                [
+                    478,
+                    1283
+                ],
+                [
+                    478,
+                    1323
+                ],
+                [
+                    437,
+                    1323
+                ]
+            ],
+            [
+                [
+                    777,
+                    1288
+                ],
+                [
+                    794,
+                    1288
+                ],
+                [
+                    794,
+                    1308
+                ],
+                [
+                    777,
+                    1308
+                ]
+            ],
+            [
+                [
+                    898,
+                    1299
+                ],
+                [
+                    922,
+                    1299
+                ],
+                [
+                    922,
+                    1323
+                ],
+                [
+                    898,
+                    1323
+                ]
+            ],
+            [
+                [
+                    1085,
+                    1291
+                ],
+                [
+                    1103,
+                    1291
+                ],
+                [
+                    1103,
+                    1309
+                ],
+                [
+                    1085,
+                    1309
+                ]
+            ],
+            [
+                [
+                    104,
+                    1331
+                ],
+                [
+                    320,
+                    1329
+                ],
+                [
+                    320,
+                    1360
+                ],
+                [
+                    104,
+                    1362
+                ]
+            ],
+            [
+                [
+                    893,
+                    1332
+                ],
+                [
+                    985,
+                    1332
+                ],
+                [
+                    985,
+                    1360
+                ],
+                [
+                    893,
+                    1360
+                ]
+            ],
+            [
+                [
+                    75,
+                    1377
+                ],
+                [
+                    1101,
+                    1374
+                ],
+                [
+                    1101,
+                    1405
+                ],
+                [
+                    75,
+                    1408
+                ]
+            ],
+            [
+                [
+                    108,
+                    1410
+                ],
+                [
+                    630,
+                    1410
+                ],
+                [
+                    630,
+                    1437
+                ],
+                [
+                    108,
+                    1437
+                ]
+            ],
+            [
+                [
+                    77,
+                    1455
+                ],
+                [
+                    965,
+                    1455
+                ],
+                [
+                    965,
+                    1484
+                ],
+                [
+                    77,
+                    1484
+                ]
+            ],
+            [
+                [
+                    109,
+                    1500
+                ],
+                [
+                    834,
+                    1500
+                ],
+                [
+                    834,
+                    1527
+                ],
+                [
+                    109,
+                    1527
+                ]
+            ],
+            [
+                [
+                    108,
+                    1546
+                ],
+                [
+                    1037,
+                    1547
+                ],
+                [
+                    1037,
+                    1575
+                ],
+                [
+                    108,
+                    1574
+                ]
+            ],
+            [
+                [
+                    1036,
+                    1570
+                ],
+                [
+                    1106,
+                    1570
+                ],
+                [
+                    1106,
+                    1631
+                ],
+                [
+                    1036,
+                    1631
+                ]
+            ],
+            [
+                [
+                    324,
+                    236
+                ],
+                [
+                    836,
+                    236
+                ],
+                [
+                    836,
+                    264
+                ],
+                [
+                    324,
+                    264
+                ]
+            ],
+            [
+                [
+                    461,
+                    501
+                ],
+                [
+                    765,
+                    501
+                ],
+                [
+                    765,
+                    528
+                ],
+                [
+                    461,
+                    528
+                ]
+            ],
+            [
+                [
+                    470,
+                    422
+                ],
+                [
+                    753,
+                    422
+                ],
+                [
+                    753,
+                    482
+                ],
+                [
+                    470,
+                    482
+                ]
+            ],
+            [
+                [
+                    663,
+                    125
+                ],
+                [
+                    839,
+                    125
+                ],
+                [
+                    839,
+                    152
+                ],
+                [
+                    663,
+                    152
+                ]
+            ],
+            [
+                [
+                    997,
+                    640
+                ],
+                [
+                    1096,
+                    640
+                ],
+                [
+                    1096,
+                    667
+                ],
+                [
+                    997,
+                    667
+                ]
+            ],
+            [
+                [
+                    106,
+                    675
+                ],
+                [
+                    316,
+                    675
+                ],
+                [
+                    316,
+                    700
+                ],
+                [
+                    106,
+                    700
+                ]
+            ],
+            [
+                [
+                    940,
+                    793
+                ],
+                [
+                    1093,
+                    793
+                ],
+                [
+                    1093,
+                    818
+                ],
+                [
+                    940,
+                    818
+                ]
+            ],
+            [
+                [
+                    108,
+                    827
+                ],
+                [
+                    237,
+                    827
+                ],
+                [
+                    237,
+                    850
+                ],
+                [
+                    108,
+                    850
+                ]
+            ],
+            [
+                [
+                    722,
+                    608
+                ],
+                [
+                    806,
+                    608
+                ],
+                [
+                    806,
+                    632
+                ],
+                [
+                    722,
+                    632
+                ]
+            ],
+            [
+                [
+                    406,
+                    350
+                ],
+                [
+                    701,
+                    350
+                ],
+                [
+                    701,
+                    410
+                ],
+                [
+                    406,
+                    410
+                ]
+            ],
+            [
+                [
+                    107,
+                    641
+                ],
+                [
+                    306,
+                    641
+                ],
+                [
+                    306,
+                    666
+                ],
+                [
+                    107,
+                    666
+                ]
+            ],
+            [
+                [
+                    473,
+                    1289
+                ],
+                [
+                    658,
+                    1289
+                ],
+                [
+                    658,
+                    1313
+                ],
+                [
+                    473,
+                    1313
+                ]
+            ],
+            [
+                [
+                    244,
+                    1289
+                ],
+                [
+                    321,
+                    1289
+                ],
+                [
+                    321,
+                    1313
+                ],
+                [
+                    244,
+                    1313
+                ]
+            ],
+            [
+                [
+                    185,
+                    114
+                ],
+                [
+                    540,
+                    114
+                ],
+                [
+                    540,
+                    172
+                ],
+                [
+                    185,
+                    172
+                ]
+            ],
+            [
+                [
+                    319,
+                    994
+                ],
+                [
+                    495,
+                    994
+                ],
+                [
+                    495,
+                    1019
+                ],
+                [
+                    319,
+                    1019
+                ]
+            ],
+            [
+                [
+                    743,
+                    285
+                ],
+                [
+                    1093,
+                    285
+                ],
+                [
+                    1093,
+                    343
+                ],
+                [
+                    743,
+                    343
+                ]
+            ],
+            [
+                [
+                    814,
+                    607
+                ],
+                [
+                    1097,
+                    607
+                ],
+                [
+                    1097,
+                    632
+                ],
+                [
+                    814,
+                    632
+                ]
+            ],
+            [
+                [
+                    307,
+                    961
+                ],
+                [
+                    824,
+                    961
+                ],
+                [
+                    824,
+                    987
+                ],
+                [
+                    307,
+                    987
+                ]
+            ],
+            [
+                [
+                    594,
+                    1201
+                ],
+                [
+                    655,
+                    1201
+                ],
+                [
+                    655,
+                    1226
+                ],
+                [
+                    594,
+                    1226
+                ]
+            ]
+        ],
+        "text_det_params": {
+            "limit_side_len": 736,
+            "limit_type": "min",
+            "thresh": 0.3,
+            "max_side_limit": 4000,
+            "box_thresh": 0.6,
+            "unclip_ratio": 1.5
+        },
+        "text_type": "general",
+        "textline_orientation_angles": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+        ],
+        "text_rec_score_thresh": 0.0,
+        "return_word_box": false,
+        "rec_texts": [
+            "Do đó",
+            ". Tương t",
+            "b) Tam giác AHB vuông ti H và tam giác CHA vuông ti H có:",
+            "Vy ΔAHB ς ΔCHA (mt góc nhn bng nhau). Do đó",
+            "c) Vì ΔAHB ε ΔCHA nên",
+            "Hai tam giác ANB và CMA có:",
+            "Vy ∆ANB ∞ ∆CMA (c.g.c).",
+            "Nhn xét. Cho ΔABC vuông ti A có đưng cao AH vi",
+            ". Theo chúng minh câu a và câu b ca Ví d 2 ta suy ra",
+            "BÀI TP",
+            "9.32. Cho tam giác ABC vuông ti A và có đưng cao AH. Bit rng",
+            "a) Tính đ dài đon thng AH.",
+            "b) Tính đ dài các đon thng AB và AC.",
+            "9.33. Cho tam giác",
+            "1. Cho đim M nm trên",
+            "cnh BC sao cho",
+            "đưng thng MN vuông góc vi AC ti N và đưng",
+            "thng MP vuông góc vi AB tiP.G",
+            "a) Chúng minh rng ΔBMP c ΔMCN.",
+            "A",
+            "b) Tính đ dài đon thng AM.",
+            "9.34. Trong Hình 9.75, cho AH, HE, HF ln lưt là các",
+            "F",
+            "đưng cao ca các tam giác ABC, AHB,",
+            "E",
+            "Chúng minh rng:",
+            "a) ΔAEH ",
+            "b)",
+            "B",
+            "H",
+            "C",
+            "c) ΔAFE ∞ ∆ABC.",
+            "Hình 9.75",
+            "9.35. Cho tam giác ABC vuông ti A có đưng cao AH. Cho M và N ln lưt là trung đim",
+            "ca AB và AC. Chúng minh ΔHBM ς ΔHAN.",
+            "9.36. Vào gn bui trưa, khi bóng bn An dài 60 cm thì bóng ct c dài 3 m.",
+            "a) Bit răng bn An cao 1,4 m. Hi ct c cao bao nhiêu mét?",
+            "b) Vào bui chiu khi bóng bn An dài 3 m, hi bóng ct c dài bao nhiêu mét?",
+            "109",
+            "\\widehat{ABH}=\\widehat{ABC}=90^{\\circ}-\\widehat{ACB}=90^{\\circ}-\\widehat{ACH}=\\widehat{CAH}.",
+            "\\widehat{NBA}=\\widehat{HBA}=\\widehat{HAC}=\\widehat{MAC}.",
+            "\\frac{NB}{AB}=\\frac{HB}{2AB}=\\frac{HA}{2CA}=\\frac{AM}{CA},",
+            "AC^{2}=CH\\cdot BC",
+            "b^{2}=a b^{\\prime}",
+            "c^{2}=a c^{\\prime};\\;h^{2}=b^{\\prime}c^{\\prime}.",
+            "BH=16cm",
+            "CH=9cm",
+            "B C=a",
+            "\\frac{HB}{AB}=\\frac{HA}{CA}\\quad\\forall\\widehat{HBA}=\\widehat{HAC}.",
+            "CH=c',AH=h",
+            "\\scriptstyle\\Delta A F H\\curvearrowright\\Delta A H C;",
+            "\\Delta A H B;",
+            "\\frac{AB}{BC}=\\frac{BH}{AB},\\quad\\text{hay}AB^{2}=BH\\cdot BC",
+            "BM=4cm.V\\tilde{e}",
+            "\\frac{AH}{CH}=\\frac{HB}{HA},\\quad\\text{hay}AH^{2}=BH\\cdot CH",
+            "AC=b,AB=c,BH=b'",
+            "ABC\\cot AB=6\\ cm,\\ AC=8\\ cm,\\ BC=10\\ cm",
+            "A H C"
+        ],
+        "rec_scores": [
+            0.9851336479187012,
+            0.9669319987297058,
+            0.9853242039680481,
+            0.9368318319320679,
+            0.9238504767417908,
+            0.9717387557029724,
+            0.9045372605323792,
+            0.9733263850212097,
+            0.9842961430549622,
+            0.9285911917686462,
+            0.9837943315505981,
+            0.9947826862335205,
+            0.9778828024864197,
+            0.9734986424446106,
+            0.958332359790802,
+            0.9646434783935547,
+            0.9909080862998962,
+            0.9586071968078613,
+            0.9418694972991943,
+            0.9991053938865662,
+            0.9924189448356628,
+            0.9756425023078918,
+            0.9998819828033447,
+            0.9974496364593506,
+            0.9983970522880554,
+            0.9724676609039307,
+            0.8498953580856323,
+            0.9996323585510254,
+            0.9998507499694824,
+            0.9998741149902344,
+            0.9309635162353516,
+            0.7876930236816406,
+            0.9529622197151184,
+            0.9795633554458618,
+            0.932902455329895,
+            0.9918515086174011,
+            0.9700562357902527,
+            0.9836360216140747,
+            0.9930459856987,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+        ],
+        "rec_polys": [
+            [
+                [
+                    105,
+                    123
+                ],
+                [
+                    186,
+                    123
+                ],
+                [
+                    186,
+                    156
+                ],
+                [
+                    105,
+                    156
+                ]
+            ],
+            [
+                [
+                    535,
+                    122
+                ],
+                [
+                    663,
+                    125
+                ],
+                [
+                    663,
+                    160
+                ],
+                [
+                    534,
+                    157
+                ]
+            ],
+            [
+                [
+                    105,
+                    185
+                ],
+                [
+                    845,
+                    185
+                ],
+                [
+                    845,
+                    218
+                ],
+                [
+                    105,
+                    218
+                ]
+            ],
+            [
+                [
+                    107,
+                    300
+                ],
+                [
+                    740,
+                    300
+                ],
+                [
+                    740,
+                    330
+                ],
+                [
+                    107,
+                    330
+                ]
+            ],
+            [
+                [
+                    108,
+                    366
+                ],
+                [
+                    402,
+                    366
+                ],
+                [
+                    402,
+                    395
+                ],
+                [
+                    108,
+                    395
+                ]
+            ],
+            [
+                [
+                    106,
+                    437
+                ],
+                [
+                    465,
+                    436
+                ],
+                [
+                    465,
+                    466
+                ],
+                [
+                    106,
+                    467
+                ]
+            ],
+            [
+                [
+                    104,
+                    542
+                ],
+                [
+                    434,
+                    545
+                ],
+                [
+                    434,
+                    578
+                ],
+                [
+                    104,
+                    576
+                ]
+            ],
+            [
+                [
+                    75,
+                    604
+                ],
+                [
+                    719,
+                    605
+                ],
+                [
+                    719,
+                    635
+                ],
+                [
+                    75,
+                    634
+                ]
+            ],
+            [
+                [
+                    303,
+                    640
+                ],
+                [
+                    993,
+                    642
+                ],
+                [
+                    993,
+                    672
+                ],
+                [
+                    303,
+                    670
+                ]
+            ],
+            [
+                [
+                    106,
+                    730
+                ],
+                [
+                    209,
+                    730
+                ],
+                [
+                    209,
+                    765
+                ],
+                [
+                    106,
+                    765
+                ]
+            ],
+            [
+                [
+                    74,
+                    791
+                ],
+                [
+                    931,
+                    790
+                ],
+                [
+                    931,
+                    821
+                ],
+                [
+                    74,
+                    822
+                ]
+            ],
+            [
+                [
+                    108,
+                    869
+                ],
+                [
+                    470,
+                    869
+                ],
+                [
+                    470,
+                    900
+                ],
+                [
+                    108,
+                    900
+                ]
+            ],
+            [
+                [
+                    105,
+                    914
+                ],
+                [
+                    600,
+                    913
+                ],
+                [
+                    600,
+                    944
+                ],
+                [
+                    105,
+                    945
+                ]
+            ],
+            [
+                [
+                    75,
+                    960
+                ],
+                [
+                    305,
+                    960
+                ],
+                [
+                    305,
+                    990
+                ],
+                [
+                    75,
+                    990
+                ]
+            ],
+            [
+                [
+                    820,
+                    958
+                ],
+                [
+                    1102,
+                    958
+                ],
+                [
+                    1102,
+                    988
+                ],
+                [
+                    820,
+                    988
+                ]
+            ],
+            [
+                [
+                    106,
+                    993
+                ],
+                [
+                    317,
+                    993
+                ],
+                [
+                    317,
+                    1023
+                ],
+                [
+                    106,
+                    1023
+                ]
+            ],
+            [
+                [
+                    491,
+                    992
+                ],
+                [
+                    1102,
+                    992
+                ],
+                [
+                    1102,
+                    1024
+                ],
+                [
+                    491,
+                    1024
+                ]
+            ],
+            [
+                [
+                    105,
+                    1024
+                ],
+                [
+                    543,
+                    1020
+                ],
+                [
+                    543,
+                    1053
+                ],
+                [
+                    105,
+                    1057
+                ]
+            ],
+            [
+                [
+                    106,
+                    1070
+                ],
+                [
+                    546,
+                    1069
+                ],
+                [
+                    546,
+                    1100
+                ],
+                [
+                    106,
+                    1101
+                ]
+            ],
+            [
+                [
+                    900,
+                    1108
+                ],
+                [
+                    917,
+                    1108
+                ],
+                [
+                    917,
+                    1129
+                ],
+                [
+                    900,
+                    1129
+                ]
+            ],
+            [
+                [
+                    105,
+                    1118
+                ],
+                [
+                    468,
+                    1116
+                ],
+                [
+                    468,
+                    1145
+                ],
+                [
+                    105,
+                    1148
+                ]
+            ],
+            [
+                [
+                    76,
+                    1165
+                ],
+                [
+                    755,
+                    1165
+                ],
+                [
+                    755,
+                    1192
+                ],
+                [
+                    76,
+                    1192
+                ]
+            ],
+            [
+                [
+                    998,
+                    1188
+                ],
+                [
+                    1017,
+                    1190
+                ],
+                [
+                    1014,
+                    1212
+                ],
+                [
+                    995,
+                    1209
+                ]
+            ],
+            [
+                [
+                    107,
+                    1201
+                ],
+                [
+                    588,
+                    1201
+                ],
+                [
+                    588,
+                    1228
+                ],
+                [
+                    107,
+                    1228
+                ]
+            ],
+            [
+                [
+                    812,
+                    1225
+                ],
+                [
+                    830,
+                    1225
+                ],
+                [
+                    830,
+                    1246
+                ],
+                [
+                    812,
+                    1246
+                ]
+            ],
+            [
+                [
+                    107,
+                    1240
+                ],
+                [
+                    327,
+                    1240
+                ],
+                [
+                    327,
+                    1271
+                ],
+                [
+                    107,
+                    1271
+                ]
+            ],
+            [
+                [
+                    103,
+                    1285
+                ],
+                [
+                    242,
+                    1282
+                ],
+                [
+                    243,
+                    1314
+                ],
+                [
+                    104,
+                    1317
+                ]
+            ],
+            [
+                [
+                    437,
+                    1283
+                ],
+                [
+                    478,
+                    1283
+                ],
+                [
+                    478,
+                    1323
+                ],
+                [
+                    437,
+                    1323
+                ]
+            ],
+            [
+                [
+                    777,
+                    1288
+                ],
+                [
+                    794,
+                    1288
+                ],
+                [
+                    794,
+                    1308
+                ],
+                [
+                    777,
+                    1308
+                ]
+            ],
+            [
+                [
+                    898,
+                    1299
+                ],
+                [
+                    922,
+                    1299
+                ],
+                [
+                    922,
+                    1323
+                ],
+                [
+                    898,
+                    1323
+                ]
+            ],
+            [
+                [
+                    1085,
+                    1291
+                ],
+                [
+                    1103,
+                    1291
+                ],
+                [
+                    1103,
+                    1309
+                ],
+                [
+                    1085,
+                    1309
+                ]
+            ],
+            [
+                [
+                    104,
+                    1331
+                ],
+                [
+                    320,
+                    1329
+                ],
+                [
+                    320,
+                    1360
+                ],
+                [
+                    104,
+                    1362
+                ]
+            ],
+            [
+                [
+                    893,
+                    1332
+                ],
+                [
+                    985,
+                    1332
+                ],
+                [
+                    985,
+                    1360
+                ],
+                [
+                    893,
+                    1360
+                ]
+            ],
+            [
+                [
+                    75,
+                    1377
+                ],
+                [
+                    1101,
+                    1374
+                ],
+                [
+                    1101,
+                    1405
+                ],
+                [
+                    75,
+                    1408
+                ]
+            ],
+            [
+                [
+                    108,
+                    1410
+                ],
+                [
+                    630,
+                    1410
+                ],
+                [
+                    630,
+                    1437
+                ],
+                [
+                    108,
+                    1437
+                ]
+            ],
+            [
+                [
+                    77,
+                    1455
+                ],
+                [
+                    965,
+                    1455
+                ],
+                [
+                    965,
+                    1484
+                ],
+                [
+                    77,
+                    1484
+                ]
+            ],
+            [
+                [
+                    109,
+                    1500
+                ],
+                [
+                    834,
+                    1500
+                ],
+                [
+                    834,
+                    1527
+                ],
+                [
+                    109,
+                    1527
+                ]
+            ],
+            [
+                [
+                    108,
+                    1546
+                ],
+                [
+                    1037,
+                    1547
+                ],
+                [
+                    1037,
+                    1575
+                ],
+                [
+                    108,
+                    1574
+                ]
+            ],
+            [
+                [
+                    1036,
+                    1570
+                ],
+                [
+                    1106,
+                    1570
+                ],
+                [
+                    1106,
+                    1631
+                ],
+                [
+                    1036,
+                    1631
+                ]
+            ],
+            [
+                [
+                    324,
+                    236
+                ],
+                [
+                    836,
+                    236
+                ],
+                [
+                    836,
+                    264
+                ],
+                [
+                    324,
+                    264
+                ]
+            ],
+            [
+                [
+                    461,
+                    501
+                ],
+                [
+                    765,
+                    501
+                ],
+                [
+                    765,
+                    528
+                ],
+                [
+                    461,
+                    528
+                ]
+            ],
+            [
+                [
+                    470,
+                    422
+                ],
+                [
+                    753,
+                    422
+                ],
+                [
+                    753,
+                    482
+                ],
+                [
+                    470,
+                    482
+                ]
+            ],
+            [
+                [
+                    663,
+                    125
+                ],
+                [
+                    839,
+                    125
+                ],
+                [
+                    839,
+                    152
+                ],
+                [
+                    663,
+                    152
+                ]
+            ],
+            [
+                [
+                    997,
+                    640
+                ],
+                [
+                    1096,
+                    640
+                ],
+                [
+                    1096,
+                    667
+                ],
+                [
+                    997,
+                    667
+                ]
+            ],
+            [
+                [
+                    106,
+                    675
+                ],
+                [
+                    316,
+                    675
+                ],
+                [
+                    316,
+                    700
+                ],
+                [
+                    106,
+                    700
+                ]
+            ],
+            [
+                [
+                    940,
+                    793
+                ],
+                [
+                    1093,
+                    793
+                ],
+                [
+                    1093,
+                    818
+                ],
+                [
+                    940,
+                    818
+                ]
+            ],
+            [
+                [
+                    108,
+                    827
+                ],
+                [
+                    237,
+                    827
+                ],
+                [
+                    237,
+                    850
+                ],
+                [
+                    108,
+                    850
+                ]
+            ],
+            [
+                [
+                    722,
+                    608
+                ],
+                [
+                    806,
+                    608
+                ],
+                [
+                    806,
+                    632
+                ],
+                [
+                    722,
+                    632
+                ]
+            ],
+            [
+                [
+                    406,
+                    350
+                ],
+                [
+                    701,
+                    350
+                ],
+                [
+                    701,
+                    410
+                ],
+                [
+                    406,
+                    410
+                ]
+            ],
+            [
+                [
+                    107,
+                    641
+                ],
+                [
+                    306,
+                    641
+                ],
+                [
+                    306,
+                    666
+                ],
+                [
+                    107,
+                    666
+                ]
+            ],
+            [
+                [
+                    473,
+                    1289
+                ],
+                [
+                    658,
+                    1289
+                ],
+                [
+                    658,
+                    1313
+                ],
+                [
+                    473,
+                    1313
+                ]
+            ],
+            [
+                [
+                    244,
+                    1289
+                ],
+                [
+                    321,
+                    1289
+                ],
+                [
+                    321,
+                    1313
+                ],
+                [
+                    244,
+                    1313
+                ]
+            ],
+            [
+                [
+                    185,
+                    114
+                ],
+                [
+                    540,
+                    114
+                ],
+                [
+                    540,
+                    172
+                ],
+                [
+                    185,
+                    172
+                ]
+            ],
+            [
+                [
+                    319,
+                    994
+                ],
+                [
+                    495,
+                    994
+                ],
+                [
+                    495,
+                    1019
+                ],
+                [
+                    319,
+                    1019
+                ]
+            ],
+            [
+                [
+                    743,
+                    285
+                ],
+                [
+                    1093,
+                    285
+                ],
+                [
+                    1093,
+                    343
+                ],
+                [
+                    743,
+                    343
+                ]
+            ],
+            [
+                [
+                    814,
+                    607
+                ],
+                [
+                    1097,
+                    607
+                ],
+                [
+                    1097,
+                    632
+                ],
+                [
+                    814,
+                    632
+                ]
+            ],
+            [
+                [
+                    307,
+                    961
+                ],
+                [
+                    824,
+                    961
+                ],
+                [
+                    824,
+                    987
+                ],
+                [
+                    307,
+                    987
+                ]
+            ],
+            [
+                [
+                    594,
+                    1201
+                ],
+                [
+                    655,
+                    1201
+                ],
+                [
+                    655,
+                    1226
+                ],
+                [
+                    594,
+                    1226
+                ]
+            ]
+        ],
+        "rec_boxes": [
+            [
+                105.0,
+                123.0,
+                186.0,
+                156.0
+            ],
+            [
+                534.0,
+                122.0,
+                663.0,
+                160.0
+            ],
+            [
+                105.0,
+                185.0,
+                845.0,
+                218.0
+            ],
+            [
+                107.0,
+                300.0,
+                740.0,
+                330.0
+            ],
+            [
+                108.0,
+                366.0,
+                402.0,
+                395.0
+            ],
+            [
+                106.0,
+                436.0,
+                465.0,
+                467.0
+            ],
+            [
+                104.0,
+                542.0,
+                434.0,
+                578.0
+            ],
+            [
+                75.0,
+                604.0,
+                719.0,
+                635.0
+            ],
+            [
+                303.0,
+                640.0,
+                993.0,
+                672.0
+            ],
+            [
+                106.0,
+                730.0,
+                209.0,
+                765.0
+            ],
+            [
+                74.0,
+                790.0,
+                931.0,
+                822.0
+            ],
+            [
+                108.0,
+                869.0,
+                470.0,
+                900.0
+            ],
+            [
+                105.0,
+                913.0,
+                600.0,
+                945.0
+            ],
+            [
+                75.0,
+                960.0,
+                305.0,
+                990.0
+            ],
+            [
+                820.0,
+                958.0,
+                1102.0,
+                988.0
+            ],
+            [
+                106.0,
+                993.0,
+                317.0,
+                1023.0
+            ],
+            [
+                491.0,
+                992.0,
+                1102.0,
+                1024.0
+            ],
+            [
+                105.0,
+                1020.0,
+                543.0,
+                1057.0
+            ],
+            [
+                106.0,
+                1069.0,
+                546.0,
+                1101.0
+            ],
+            [
+                900.0,
+                1108.0,
+                917.0,
+                1129.0
+            ],
+            [
+                105.0,
+                1116.0,
+                468.0,
+                1148.0
+            ],
+            [
+                76.0,
+                1165.0,
+                755.0,
+                1192.0
+            ],
+            [
+                995.0,
+                1188.0,
+                1017.0,
+                1212.0
+            ],
+            [
+                107.0,
+                1201.0,
+                588.0,
+                1228.0
+            ],
+            [
+                812.0,
+                1225.0,
+                830.0,
+                1246.0
+            ],
+            [
+                107.0,
+                1240.0,
+                327.0,
+                1271.0
+            ],
+            [
+                103.0,
+                1282.0,
+                243.0,
+                1317.0
+            ],
+            [
+                437.0,
+                1283.0,
+                478.0,
+                1323.0
+            ],
+            [
+                777.0,
+                1288.0,
+                794.0,
+                1308.0
+            ],
+            [
+                898.0,
+                1299.0,
+                922.0,
+                1323.0
+            ],
+            [
+                1085.0,
+                1291.0,
+                1103.0,
+                1309.0
+            ],
+            [
+                104.0,
+                1329.0,
+                320.0,
+                1362.0
+            ],
+            [
+                893.0,
+                1332.0,
+                985.0,
+                1360.0
+            ],
+            [
+                75.0,
+                1374.0,
+                1101.0,
+                1408.0
+            ],
+            [
+                108.0,
+                1410.0,
+                630.0,
+                1437.0
+            ],
+            [
+                77.0,
+                1455.0,
+                965.0,
+                1484.0
+            ],
+            [
+                109.0,
+                1500.0,
+                834.0,
+                1527.0
+            ],
+            [
+                108.0,
+                1546.0,
+                1037.0,
+                1575.0
+            ],
+            [
+                1036.0,
+                1570.0,
+                1106.0,
+                1631.0
+            ],
+            [
+                324.456787109375,
+                236.54183959960938,
+                836.544189453125,
+                264.1671447753906
+            ],
+            [
+                461.227783203125,
+                501.03546142578125,
+                765.6678466796875,
+                528.7595825195312
+            ],
+            [
+                470.0369873046875,
+                422.1021728515625,
+                753.5084228515625,
+                482.68536376953125
+            ],
+            [
+                663.557861328125,
+                125.6484375,
+                839.928955078125,
+                152.31097412109375
+            ],
+            [
+                997.2124633789062,
+                640.2605590820312,
+                1096.58203125,
+                667.1206665039062
+            ],
+            [
+                106.98074340820312,
+                675.2825927734375,
+                316.9046325683594,
+                700.4591064453125
+            ],
+            [
+                940.6153564453125,
+                793.899169921875,
+                1093.6998291015625,
+                818.98583984375
+            ],
+            [
+                108.99961853027344,
+                827.0738525390625,
+                237.3909454345703,
+                850.1607666015625
+            ],
+            [
+                722.9419555664062,
+                608.8035888671875,
+                806.4839477539062,
+                632.078125
+            ],
+            [
+                406.35052490234375,
+                350.93341064453125,
+                701.5012817382812,
+                410.20343017578125
+            ],
+            [
+                107.81299591064453,
+                641.5975341796875,
+                306.208740234375,
+                666.292724609375
+            ],
+            [
+                473.16217041015625,
+                1289.1544189453125,
+                658.1647338867188,
+                1313.9835205078125
+            ],
+            [
+                244.22300720214844,
+                1289.04296875,
+                321.0450439453125,
+                1313.123779296875
+            ],
+            [
+                185.55850219726562,
+                114.93659973144531,
+                540.600341796875,
+                172.80116271972656
+            ],
+            [
+                319.1092834472656,
+                994.3102416992188,
+                495.8061828613281,
+                1019.5187377929688
+            ],
+            [
+                743.541015625,
+                285.83343505859375,
+                1093.4832763671875,
+                343.41888427734375
+            ],
+            [
+                814.897705078125,
+                607.588623046875,
+                1097.7547607421875,
+                632.8465576171875
+            ],
+            [
+                307.345703125,
+                961.54052734375,
+                824.830078125,
+                987.04150390625
+            ],
+            [
+                594.6429443359375,
+                1201.354736328125,
+                655.0550537109375,
+                1226.4453125
+            ]
+        ]
+    },
+    "formula_res_list": [
+        {
+            "input_path": null,
+            "page_index": null,
+            "rec_formula": "\\widehat{ABH}=\\widehat{ABC}=90^{\\circ}-\\widehat{ACB}=90^{\\circ}-\\widehat{ACH}=\\widehat{CAH}.",
+            "formula_region_id": 1,
+            "dt_polys": [
+                324.456787109375,
+                236.54183959960938,
+                836.544189453125,
+                264.1671447753906
+            ]
+        },
+        {
+            "input_path": null,
+            "page_index": null,
+            "rec_formula": "\\widehat{NBA}=\\widehat{HBA}=\\widehat{HAC}=\\widehat{MAC}.",
+            "formula_region_id": 2,
+            "dt_polys": [
+                461.227783203125,
+                501.03546142578125,
+                765.6678466796875,
+                528.7595825195312
+            ]
+        },
+        {
+            "input_path": null,
+            "page_index": null,
+            "rec_formula": "\\frac{NB}{AB}=\\frac{HB}{2AB}=\\frac{HA}{2CA}=\\frac{AM}{CA},",
+            "formula_region_id": 3,
+            "dt_polys": [
+                470.0369873046875,
+                422.1021728515625,
+                753.5084228515625,
+                482.68536376953125
+            ]
+        },
+        {
+            "input_path": null,
+            "page_index": null,
+            "rec_formula": "AC^{2}=CH\\cdot BC",
+            "formula_region_id": 4,
+            "dt_polys": [
+                663.557861328125,
+                125.6484375,
+                839.928955078125,
+                152.31097412109375
+            ]
+        },
+        {
+            "input_path": null,
+            "page_index": null,
+            "rec_formula": "b^{2}=a b^{\\prime}",
+            "formula_region_id": 5,
+            "dt_polys": [
+                997.2124633789062,
+                640.2605590820312,
+                1096.58203125,
+                667.1206665039062
+            ]
+        },
+        {
+            "input_path": null,
+            "page_index": null,
+            "rec_formula": "c^{2}=a c^{\\prime};\\;h^{2}=b^{\\prime}c^{\\prime}.",
+            "formula_region_id": 6,
+            "dt_polys": [
+                106.98074340820312,
+                675.2825927734375,
+                316.9046325683594,
+                700.4591064453125
+            ]
+        },
+        {
+            "input_path": null,
+            "page_index": null,
+            "rec_formula": "BH=16cm",
+            "formula_region_id": 7,
+            "dt_polys": [
+                940.6153564453125,
+                793.899169921875,
+                1093.6998291015625,
+                818.98583984375
+            ]
+        },
+        {
+            "input_path": null,
+            "page_index": null,
+            "rec_formula": "CH=9cm",
+            "formula_region_id": 8,
+            "dt_polys": [
+                108.99961853027344,
+                827.0738525390625,
+                237.3909454345703,
+                850.1607666015625
+            ]
+        },
+        {
+            "input_path": null,
+            "page_index": null,
+            "rec_formula": "B C=a",
+            "formula_region_id": 9,
+            "dt_polys": [
+                722.9419555664062,
+                608.8035888671875,
+                806.4839477539062,
+                632.078125
+            ]
+        },
+        {
+            "input_path": null,
+            "page_index": null,
+            "rec_formula": "\\frac{HB}{AB}=\\frac{HA}{CA}\\quad\\forall\\widehat{HBA}=\\widehat{HAC}.",
+            "formula_region_id": 10,
+            "dt_polys": [
+                406.35052490234375,
+                350.93341064453125,
+                701.5012817382812,
+                410.20343017578125
+            ]
+        },
+        {
+            "input_path": null,
+            "page_index": null,
+            "rec_formula": "CH=c',AH=h",
+            "formula_region_id": 11,
+            "dt_polys": [
+                107.81299591064453,
+                641.5975341796875,
+                306.208740234375,
+                666.292724609375
+            ]
+        },
+        {
+            "input_path": null,
+            "page_index": null,
+            "rec_formula": "\\scriptstyle\\Delta A F H\\curvearrowright\\Delta A H C;",
+            "formula_region_id": 12,
+            "dt_polys": [
+                473.16217041015625,
+                1289.1544189453125,
+                658.1647338867188,
+                1313.9835205078125
+            ]
+        },
+        {
+            "input_path": null,
+            "page_index": null,
+            "rec_formula": "\\Delta A H B;",
+            "formula_region_id": 13,
+            "dt_polys": [
+                244.22300720214844,
+                1289.04296875,
+                321.0450439453125,
+                1313.123779296875
+            ]
+        },
+        {
+            "input_path": null,
+            "page_index": null,
+            "rec_formula": "\\frac{AB}{BC}=\\frac{BH}{AB},\\quad\\text{hay}AB^{2}=BH\\cdot BC",
+            "formula_region_id": 14,
+            "dt_polys": [
+                185.55850219726562,
+                114.93659973144531,
+                540.600341796875,
+                172.80116271972656
+            ]
+        },
+        {
+            "input_path": null,
+            "page_index": null,
+            "rec_formula": "BM=4cm.V\\tilde{e}",
+            "formula_region_id": 15,
+            "dt_polys": [
+                319.1092834472656,
+                994.3102416992188,
+                495.8061828613281,
+                1019.5187377929688
+            ]
+        },
+        {
+            "input_path": null,
+            "page_index": null,
+            "rec_formula": "\\frac{AH}{CH}=\\frac{HB}{HA},\\quad\\text{hay}AH^{2}=BH\\cdot CH",
+            "formula_region_id": 16,
+            "dt_polys": [
+                743.541015625,
+                285.83343505859375,
+                1093.4832763671875,
+                343.41888427734375
+            ]
+        },
+        {
+            "input_path": null,
+            "page_index": null,
+            "rec_formula": "AC=b,AB=c,BH=b'",
+            "formula_region_id": 17,
+            "dt_polys": [
+                814.897705078125,
+                607.588623046875,
+                1097.7547607421875,
+                632.8465576171875
+            ]
+        },
+        {
+            "input_path": null,
+            "page_index": null,
+            "rec_formula": "ABC\\cot AB=6\\ cm,\\ AC=8\\ cm,\\ BC=10\\ cm",
+            "formula_region_id": 18,
+            "dt_polys": [
+                307.345703125,
+                961.54052734375,
+                824.830078125,
+                987.04150390625
+            ]
+        },
+        {
+            "input_path": null,
+            "page_index": null,
+            "rec_formula": "A H C",
+            "formula_region_id": 19,
+            "dt_polys": [
+                594.6429443359375,
+                1201.354736328125,
+                655.0550537109375,
+                1226.4453125
+            ]
+        }
+    ]
+}

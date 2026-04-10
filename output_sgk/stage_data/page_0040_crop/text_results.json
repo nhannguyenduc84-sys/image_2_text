@@ -1,0 +1,23 @@
+{
+  "r0_l000": "7.14.Chu vi của một mảnh vườn hình chữ nhật là 42 m. Tìm chiều dài và chiều rộng của",
+  "r0_l001": "mảnh vườn, biết chiều rộng ngắn hơn chiều dài là 3 m.",
+  "r1_l000": "7.15. Một chiếc áo len sau khi giảm giá 30% được bán với giá 399 nghìn đồng, Hỏi giá",
+  "r1_l001": "ban đầu của chiếc áo len đó là bao nhiêu?",
+  "r2_l000": "7.16. Một xưởng may áo sơ mi dự định hoàn thành kế hoạch trong 25 ngày. Nhưng mỗi",
+  "r2_l001": "ngày đã vượt năng suất so với dự định là 2 áo nên đã hoàn thành sớm hơn 1 ngày",
+  "r2_l002": "và vượt kế hoạch được giao là 8 áo. Hỏi số áo sơ mi mà xưởng may được giao là",
+  "r2_l003": "bao nhiêu?",
+  "r3_l000": "7.17. Để khuyến khích tiết kiệm điện, giá điện sinh hoạt được tính theo kiểu luỹ tiến,",
+  "r3_l001": "nghĩa là nếu người sử dụng càng dùng nhiều điện thì giá mỗi số điện (1 kWh) càng",
+  "r3_l002": "tăng theo các mức như sau:",
+  "r4_l000": "Mức 1: Tính cho số điện từ 0 đến 50.",
+  "r5_l000": "Mức 2: Tính cho số điện từ 51 đến 100, mỗi số điện đắt hơn 56 đồng so với mức 1.",
+  "r6_l000": "Mức 3: Tính cho số điện từ 101 đến 200, mỗi số điện đắt hơn 280 đồng so với mức 2.",
+  "r7_l000": "Ngoài ra, người sử dụng còn phải trả thêm 10% thuế giá trị gia tăng (thuế VAT).",
+  "r8_l000": "Tháng vừa qua, gia đình bạn Tuấn dùng hết 95 số điện và phải trả 178 123 đồng.",
+  "r8_l001": "Hỏi giá của mỗi số điện ở mức 1 là bao nhiêu?",
+  "r9_l000": "NONTRI THỨC",
+  "r9_l001": "TIẾT KIỆM ĐIỆN",
+  "r9_l002": "VÌ MỘT HÀNH TINH XANH",
+  "r10_l000": "39"
+}

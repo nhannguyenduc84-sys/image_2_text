@@ -1,0 +1,268 @@
+{
+  "source_image": "D:\\Project\\Image_to_text\\input\\page_0001.png",
+  "pp_json": "D:\\Project\\Image_to_text\\output_sgk\\stage_data\\page_0001_crop\\page_0001_res.json",
+  "regions": [
+    {
+      "block_id": 1,
+      "block_order": 1,
+      "block_label": "text",
+      "lines": [
+        {
+          "line_id": "r1_l000",
+          "crop_path": "D:\\Project\\Image_to_text\\output_sgk\\stage_data\\page_0001_crop\\cropped_lines\\r1_l000_text.jpg",
+          "is_formula": false
+        },
+        {
+          "line_id": "r1_l001",
+          "crop_path": "D:\\Project\\Image_to_text\\output_sgk\\stage_data\\page_0001_crop\\cropped_lines\\r1_l001_text.jpg",
+          "is_formula": false
+        },
+        {
+          "line_id": "r1_l002",
+          "crop_path": "D:\\Project\\Image_to_text\\output_sgk\\stage_data\\page_0001_crop\\cropped_lines\\r1_l002_text.jpg",
+          "is_formula": false
+        },
+        {
+          "line_id": "r1_l003",
+          "crop_path": "D:\\Project\\Image_to_text\\output_sgk\\stage_data\\page_0001_crop\\cropped_lines\\r1_l003_text.jpg",
+          "is_formula": false
+        },
+        {
+          "line_id": "r1_l004",
+          "crop_path": "D:\\Project\\Image_to_text\\output_sgk\\stage_data\\page_0001_crop\\cropped_lines\\r1_l004_text.jpg",
+          "is_formula": false
+        },
+        {
+          "line_id": "r1_l005",
+          "crop_path": "D:\\Project\\Image_to_text\\output_sgk\\stage_data\\page_0001_crop\\cropped_lines\\r1_l005_text.jpg",
+          "is_formula": false
+        },
+        {
+          "line_id": "r1_l006",
+          "crop_path": "D:\\Project\\Image_to_text\\output_sgk\\stage_data\\page_0001_crop\\cropped_lines\\r1_l006_text.jpg",
+          "is_formula": false
+        },
+        {
+          "line_id": "r1_l007",
+          "crop_path": "D:\\Project\\Image_to_text\\output_sgk\\stage_data\\page_0001_crop\\cropped_lines\\r1_l007_text.jpg",
+          "is_formula": false
+        },
+        {
+          "line_id": "r1_l008",
+          "crop_path": "D:\\Project\\Image_to_text\\output_sgk\\stage_data\\page_0001_crop\\cropped_lines\\r1_l008_text.jpg",
+          "is_formula": false
+        },
+        {
+          "line_id": "r1_l009",
+          "crop_path": "D:\\Project\\Image_to_text\\output_sgk\\stage_data\\page_0001_crop\\cropped_lines\\r1_l009_text.jpg",
+          "is_formula": false
+        },
+        {
+          "line_id": "r1_l010",
+          "crop_path": "D:\\Project\\Image_to_text\\output_sgk\\stage_data\\page_0001_crop\\cropped_lines\\r1_l010_text.jpg",
+          "is_formula": false
+        },
+        {
+          "line_id": "r1_l011",
+          "crop_path": "D:\\Project\\Image_to_text\\output_sgk\\stage_data\\page_0001_crop\\cropped_lines\\r1_l011_text.jpg",
+          "is_formula": false
+        },
+        {
+          "line_id": "r1_l012",
+          "crop_path": "D:\\Project\\Image_to_text\\output_sgk\\stage_data\\page_0001_crop\\cropped_lines\\r1_l012_text.jpg",
+          "is_formula": false
+        },
+        {
+          "line_id": "r1_l013",
+          "crop_path": "D:\\Project\\Image_to_text\\output_sgk\\stage_data\\page_0001_crop\\cropped_lines\\r1_l013_text.jpg",
+          "is_formula": false
+        },
+        {
+          "line_id": "r1_l014",
+          "crop_path": "D:\\Project\\Image_to_text\\output_sgk\\stage_data\\page_0001_crop\\cropped_lines\\r1_l014_text.jpg",
+          "is_formula": false
+        },
+        {
+          "line_id": "r1_l015",
+          "crop_path": "D:\\Project\\Image_to_text\\output_sgk\\stage_data\\page_0001_crop\\cropped_lines\\r1_l015_text.jpg",
+          "is_formula": false
+        },
+        {
+          "line_id": "r1_l016",
+          "crop_path": "D:\\Project\\Image_to_text\\output_sgk\\stage_data\\page_0001_crop\\cropped_lines\\r1_l016_text.jpg",
+          "is_formula": false
+        },
+        {
+          "line_id": "r1_l017",
+          "crop_path": "D:\\Project\\Image_to_text\\output_sgk\\stage_data\\page_0001_crop\\cropped_lines\\r1_l017_text.jpg",
+          "is_formula": false
+        },
+        {
+          "line_id": "r1_l018",
+          "crop_path": "D:\\Project\\Image_to_text\\output_sgk\\stage_data\\page_0001_crop\\cropped_lines\\r1_l018_text.jpg",
+          "is_formula": false
+        },
+        {
+          "line_id": "r1_l019",
+          "crop_path": "D:\\Project\\Image_to_text\\output_sgk\\stage_data\\page_0001_crop\\cropped_lines\\r1_l019_text.jpg",
+          "is_formula": false
+        },
+        {
+          "line_id": "r1_l020",
+          "crop_path": "D:\\Project\\Image_to_text\\output_sgk\\stage_data\\page_0001_crop\\cropped_lines\\r1_l020_text.jpg",
+          "is_formula": false
+        },
+        {
+          "line_id": "r1_l021",
+          "crop_path": "D:\\Project\\Image_to_text\\output_sgk\\stage_data\\page_0001_crop\\cropped_lines\\r1_l021_text.jpg",
+          "is_formula": false
+        },
+        {
+          "line_id": "r1_l022",
+          "crop_path": "D:\\Project\\Image_to_text\\output_sgk\\stage_data\\page_0001_crop\\cropped_lines\\r1_l022_text.jpg",
+          "is_formula": false
+        },
+        {
+          "line_id": "r1_l023",
+          "crop_path": "D:\\Project\\Image_to_text\\output_sgk\\stage_data\\page_0001_crop\\cropped_lines\\r1_l023_text.jpg",
+          "is_formula": false
+        },
+        {
+          "line_id": "r1_l024",
+          "crop_path": "D:\\Project\\Image_to_text\\output_sgk\\stage_data\\page_0001_crop\\cropped_lines\\r1_l024_text.jpg",
+          "is_formula": false
+        },
+        {
+          "line_id": "r1_l025",
+          "crop_path": "D:\\Project\\Image_to_text\\output_sgk\\stage_data\\page_0001_crop\\cropped_lines\\r1_l025_text.jpg",
+          "is_formula": false
+        },
+        {
+          "line_id": "r1_l026",
+          "crop_path": "D:\\Project\\Image_to_text\\output_sgk\\stage_data\\page_0001_crop\\cropped_lines\\r1_l026_text.jpg",
+          "is_formula": false
+        },
+        {
+          "line_id": "r1_l027",
+          "crop_path": "D:\\Project\\Image_to_text\\output_sgk\\stage_data\\page_0001_crop\\cropped_lines\\r1_l027_text.jpg",
+          "is_formula": false
+        },
+        {
+          "line_id": "r1_l028",
+          "crop_path": "D:\\Project\\Image_to_text\\output_sgk\\stage_data\\page_0001_crop\\cropped_lines\\r1_l028_text.jpg",
+          "is_formula": false
+        },
+        {
+          "line_id": "r1_l029",
+          "crop_path": "D:\\Project\\Image_to_text\\output_sgk\\stage_data\\page_0001_crop\\cropped_lines\\r1_l029_text.jpg",
+          "is_formula": false
+        },
+        {
+          "line_id": "r1_l030",
+          "crop_path": "D:\\Project\\Image_to_text\\output_sgk\\stage_data\\page_0001_crop\\cropped_lines\\r1_l030_text.jpg",
+          "is_formula": false
+        },
+        {
+          "line_id": "r1_l031",
+          "crop_path": "D:\\Project\\Image_to_text\\output_sgk\\stage_data\\page_0001_crop\\cropped_lines\\r1_l031_text.jpg",
+          "is_formula": false
+        },
+        {
+          "line_id": "r1_l032",
+          "crop_path": "D:\\Project\\Image_to_text\\output_sgk\\stage_data\\page_0001_crop\\cropped_lines\\r1_l032_text.jpg",
+          "is_formula": false
+        },
+        {
+          "line_id": "r1_l033",
+          "crop_path": "D:\\Project\\Image_to_text\\output_sgk\\stage_data\\page_0001_crop\\cropped_lines\\r1_l033_text.jpg",
+          "is_formula": false
+        },
+        {
+          "line_id": "r1_l034",
+          "crop_path": "D:\\Project\\Image_to_text\\output_sgk\\stage_data\\page_0001_crop\\cropped_lines\\r1_l034_text.jpg",
+          "is_formula": false
+        },
+        {
+          "line_id": "r1_l035",
+          "crop_path": "D:\\Project\\Image_to_text\\output_sgk\\stage_data\\page_0001_crop\\cropped_lines\\r1_l035_text.jpg",
+          "is_formula": false
+        },
+        {
+          "line_id": "r1_l036",
+          "crop_path": "D:\\Project\\Image_to_text\\output_sgk\\stage_data\\page_0001_crop\\cropped_lines\\r1_l036_text.jpg",
+          "is_formula": false
+        }
+      ]
+    },
+    {
+      "block_id": 0,
+      "block_order": null,
+      "block_label": "header",
+      "lines": [
+        {
+          "line_id": "r0_l000",
+          "crop_path": "D:\\Project\\Image_to_text\\output_sgk\\stage_data\\page_0001_crop\\cropped_lines\\r0_l000_header.jpg",
+          "is_formula": false
+        },
+        {
+          "line_id": "r0_l001",
+          "crop_path": "D:\\Project\\Image_to_text\\output_sgk\\stage_data\\page_0001_crop\\cropped_lines\\r0_l001_header.jpg",
+          "is_formula": false
+        }
+      ]
+    },
+    {
+      "block_id": 2,
+      "block_order": null,
+      "block_label": "image",
+      "lines": [
+        {
+          "line_id": "r2_l000",
+          "crop_path": "D:\\Project\\Image_to_text\\output_sgk\\stage_data\\page_0001_crop\\cropped_lines\\r2_l000_image.jpg",
+          "is_formula": false
+        },
+        {
+          "line_id": "r2_l001",
+          "crop_path": "D:\\Project\\Image_to_text\\output_sgk\\stage_data\\page_0001_crop\\cropped_lines\\r2_l001_image.jpg",
+          "is_formula": false
+        },
+        {
+          "line_id": "r2_l002",
+          "crop_path": "D:\\Project\\Image_to_text\\output_sgk\\stage_data\\page_0001_crop\\cropped_lines\\r2_l002_image.jpg",
+          "is_formula": false
+        },
+        {
+          "line_id": "r2_l003",
+          "crop_path": "D:\\Project\\Image_to_text\\output_sgk\\stage_data\\page_0001_crop\\cropped_lines\\r2_l003_image.jpg",
+          "is_formula": false
+        },
+        {
+          "line_id": "r2_l004",
+          "crop_path": "D:\\Project\\Image_to_text\\output_sgk\\stage_data\\page_0001_crop\\cropped_lines\\r2_l004_image.jpg",
+          "is_formula": false
+        },
+        {
+          "line_id": "r2_l005",
+          "crop_path": "D:\\Project\\Image_to_text\\output_sgk\\stage_data\\page_0001_crop\\cropped_lines\\r2_l005_image.jpg",
+          "is_formula": false
+        },
+        {
+          "line_id": "r2_l006",
+          "crop_path": "D:\\Project\\Image_to_text\\output_sgk\\stage_data\\page_0001_crop\\cropped_lines\\r2_l006_image.jpg",
+          "is_formula": false
+        },
+        {
+          "line_id": "r2_l007",
+          "crop_path": "D:\\Project\\Image_to_text\\output_sgk\\stage_data\\page_0001_crop\\cropped_lines\\r2_l007_image.jpg",
+          "is_formula": false
+        },
+        {
+          "line_id": "r2_l008",
+          "crop_path": "D:\\Project\\Image_to_text\\output_sgk\\stage_data\\page_0001_crop\\cropped_lines\\r2_l008_image.jpg",
+          "is_formula": false
+        }
+      ]
+    }
+  ],
+  "unassigned": []
+}

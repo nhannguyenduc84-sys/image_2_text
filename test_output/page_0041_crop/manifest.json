@@ -1,0 +1,594 @@
+{
+  "source_image": "D:\\Project\\Image_to_text\\table_input\\page_0041.png",
+  "pp_json": "D:\\Project\\Image_to_text\\test_output\\page_0041_crop\\page_0041_res.json",
+  "regions": [
+    {
+      "block_id": 0,
+      "block_order": 1,
+      "block_label": "paragraph_title",
+      "block_content": "27",
+      "is_formula": false,
+      "is_table": false,
+      "lines": [
+        {
+          "line_id": "r0_l000",
+          "crop_path": "D:\\Project\\Image_to_text\\test_output\\page_0041_crop\\cropped_lines\\r0_l000_paragraph_title.jpg"
+        }
+      ]
+    },
+    {
+      "block_id": 1,
+      "block_order": 2,
+      "block_label": "paragraph_title",
+      "block_content": "KHÁI NIM HÀM S VÀ Đ TH CA HÀM S ",
+      "is_formula": false,
+      "is_table": false,
+      "lines": [
+        {
+          "line_id": "r1_l000",
+          "crop_path": "D:\\Project\\Image_to_text\\test_output\\page_0041_crop\\cropped_lines\\r1_l000_paragraph_title.jpg"
+        }
+      ]
+    },
+    {
+      "block_id": 2,
+      "block_order": 3,
+      "block_label": "paragraph_title",
+      "block_content": "Khái nim, thut ng ",
+      "is_formula": false,
+      "is_table": false,
+      "lines": [
+        {
+          "line_id": "r2_l000",
+          "crop_path": "D:\\Project\\Image_to_text\\test_output\\page_0041_crop\\cropped_lines\\r2_l000_paragraph_title.jpg"
+        }
+      ]
+    },
+    {
+      "block_id": 3,
+      "block_order": 4,
+      "block_label": "text",
+      "block_content": "Hàm s ",
+      "is_formula": false,
+      "is_table": false,
+      "lines": [
+        {
+          "line_id": "r3_l000",
+          "crop_path": "D:\\Project\\Image_to_text\\test_output\\page_0041_crop\\cropped_lines\\r3_l000_text.jpg"
+        }
+      ]
+    },
+    {
+      "block_id": 4,
+      "block_order": 5,
+      "block_label": "text",
+      "block_content": "•Bin s ",
+      "is_formula": false,
+      "is_table": false,
+      "lines": [
+        {
+          "line_id": "r4_l000",
+          "crop_path": "D:\\Project\\Image_to_text\\test_output\\page_0041_crop\\cropped_lines\\r4_l000_text.jpg"
+        }
+      ]
+    },
+    {
+      "block_id": 5,
+      "block_order": 6,
+      "block_label": "text",
+      "block_content": "Mt phng to đ",
+      "is_formula": false,
+      "is_table": false,
+      "lines": [
+        {
+          "line_id": "r5_l000",
+          "crop_path": "D:\\Project\\Image_to_text\\test_output\\page_0041_crop\\cropped_lines\\r5_l000_text.jpg"
+        }
+      ]
+    },
+    {
+      "block_id": 6,
+      "block_order": 7,
+      "block_label": "text",
+      "block_content": "To đ ca đim ",
+      "is_formula": false,
+      "is_table": false,
+      "lines": [
+        {
+          "line_id": "r6_l000",
+          "crop_path": "D:\\Project\\Image_to_text\\test_output\\page_0041_crop\\cropped_lines\\r6_l000_text.jpg"
+        }
+      ]
+    },
+    {
+      "block_id": 7,
+      "block_order": 8,
+      "block_label": "text",
+      "block_content": "Đ th ca hàm s ",
+      "is_formula": false,
+      "is_table": false,
+      "lines": [
+        {
+          "line_id": "r7_l000",
+          "crop_path": "D:\\Project\\Image_to_text\\test_output\\page_0041_crop\\cropped_lines\\r7_l000_text.jpg"
+        }
+      ]
+    },
+    {
+      "block_id": 8,
+      "block_order": 9,
+      "block_label": "text",
+      "block_content": "Hình 7.1 là biu đđon thng mô t sn lưng tiêu th ô tô ca th trưng Vit Nam trong 5 tháng đu năm 2020.Em hãy cho bit trong thángnào thì s lưng ô tô tiêu th là ít nht.",
+      "is_formula": false,
+      "is_table": false,
+      "lines": [
+        {
+          "line_id": "r8_l000",
+          "crop_path": "D:\\Project\\Image_to_text\\test_output\\page_0041_crop\\cropped_lines\\r8_l000_text.jpg"
+        },
+        {
+          "line_id": "r8_l001",
+          "crop_path": "D:\\Project\\Image_to_text\\test_output\\page_0041_crop\\cropped_lines\\r8_l001_text.jpg"
+        },
+        {
+          "line_id": "r8_l002",
+          "crop_path": "D:\\Project\\Image_to_text\\test_output\\page_0041_crop\\cropped_lines\\r8_l002_text.jpg"
+        },
+        {
+          "line_id": "r8_l003",
+          "crop_path": "D:\\Project\\Image_to_text\\test_output\\page_0041_crop\\cropped_lines\\r8_l003_text.jpg"
+        },
+        {
+          "line_id": "r8_l004",
+          "crop_path": "D:\\Project\\Image_to_text\\test_output\\page_0041_crop\\cropped_lines\\r8_l004_text.jpg"
+        },
+        {
+          "line_id": "r8_l005",
+          "crop_path": "D:\\Project\\Image_to_text\\test_output\\page_0041_crop\\cropped_lines\\r8_l005_text.jpg"
+        },
+        {
+          "line_id": "r8_l006",
+          "crop_path": "D:\\Project\\Image_to_text\\test_output\\page_0041_crop\\cropped_lines\\r8_l006_text.jpg"
+        },
+        {
+          "line_id": "r8_l007",
+          "crop_path": "D:\\Project\\Image_to_text\\test_output\\page_0041_crop\\cropped_lines\\r8_l007_text.jpg"
+        }
+      ]
+    },
+    {
+      "block_id": 9,
+      "block_order": 10,
+      "block_label": "paragraph_title",
+      "block_content": "KHÁI NIM HÀM S ",
+      "is_formula": false,
+      "is_table": false,
+      "lines": [
+        {
+          "line_id": "r9_l000",
+          "crop_path": "D:\\Project\\Image_to_text\\test_output\\page_0041_crop\\cropped_lines\\r9_l000_paragraph_title.jpg"
+        }
+      ]
+    },
+    {
+      "block_id": 10,
+      "block_order": 11,
+      "block_label": "paragraph_title",
+      "block_content": "Nhn bit khái nim hàm s ",
+      "is_formula": false,
+      "is_table": false,
+      "lines": [
+        {
+          "line_id": "r10_l000",
+          "crop_path": "D:\\Project\\Image_to_text\\test_output\\page_0041_crop\\cropped_lines\\r10_l000_paragraph_title.jpg"
+        }
+      ]
+    },
+    {
+      "block_id": 11,
+      "block_order": 12,
+      "block_label": "paragraph_title",
+      "block_content": "Kin thc, kĩ nng ",
+      "is_formula": false,
+      "is_table": false,
+      "lines": [
+        {
+          "line_id": "r11_l000",
+          "crop_path": "D:\\Project\\Image_to_text\\test_output\\page_0041_crop\\cropped_lines\\r11_l000_paragraph_title.jpg"
+        }
+      ]
+    },
+    {
+      "block_id": 12,
+      "block_order": 13,
+      "block_label": "text",
+      "block_content": "•Nhn bit nhng mô hình thc t dn đn khái nim hàm s.",
+      "is_formula": false,
+      "is_table": false,
+      "lines": [
+        {
+          "line_id": "r12_l000",
+          "crop_path": "D:\\Project\\Image_to_text\\test_output\\page_0041_crop\\cropped_lines\\r12_l000_text.jpg"
+        }
+      ]
+    },
+    {
+      "block_id": 13,
+      "block_order": 14,
+      "block_label": "text",
+      "block_content": "•Tính giá tr ca hàm s khi hàm s đó xác đnh bi công thc.",
+      "is_formula": false,
+      "is_table": false,
+      "lines": [
+        {
+          "line_id": "r13_l000",
+          "crop_path": "D:\\Project\\Image_to_text\\test_output\\page_0041_crop\\cropped_lines\\r13_l000_text.jpg"
+        }
+      ]
+    },
+    {
+      "block_id": 14,
+      "block_order": 15,
+      "block_label": "text",
+      "block_content": "Xác đinh toa đ ca môt đim trên mt phng to đ; xác đnh mt đim trên mt phng to đ khi bit to đ ca nó.",
+      "is_formula": false,
+      "is_table": false,
+      "lines": [
+        {
+          "line_id": "r14_l000",
+          "crop_path": "D:\\Project\\Image_to_text\\test_output\\page_0041_crop\\cropped_lines\\r14_l000_text.jpg"
+        },
+        {
+          "line_id": "r14_l001",
+          "crop_path": "D:\\Project\\Image_to_text\\test_output\\page_0041_crop\\cropped_lines\\r14_l001_text.jpg"
+        }
+      ]
+    },
+    {
+      "block_id": 15,
+      "block_order": 16,
+      "block_label": "text",
+      "block_content": "•Nhân bit đ thi hàm s.",
+      "is_formula": false,
+      "is_table": false,
+      "lines": [
+        {
+          "line_id": "r15_l000",
+          "crop_path": "D:\\Project\\Image_to_text\\test_output\\page_0041_crop\\cropped_lines\\r15_l000_text.jpg"
+        }
+      ]
+    },
+    {
+      "block_id": 18,
+      "block_order": 17,
+      "block_label": "text",
+      "block_content": "HD1Qung đưng đi đưc S (km) ca mt ô tô chuyn đng vi vn tc 60 km/h đưc cho bi công thc $S=60t,$ , trong đó t (gi) là thi gian ô tô di chuyn.",
+      "is_formula": false,
+      "is_table": false,
+      "lines": [
+        {
+          "line_id": "r18_l000",
+          "crop_path": "D:\\Project\\Image_to_text\\test_output\\page_0041_crop\\cropped_lines\\r18_l000_text.jpg"
+        },
+        {
+          "line_id": "r18_l001",
+          "crop_path": "D:\\Project\\Image_to_text\\test_output\\page_0041_crop\\cropped_lines\\r18_l001_text.jpg"
+        },
+        {
+          "line_id": "r18_l002",
+          "crop_path": "D:\\Project\\Image_to_text\\test_output\\page_0041_crop\\cropped_lines\\r18_l002_text.jpg"
+        },
+        {
+          "line_id": "r18_l003",
+          "crop_path": "D:\\Project\\Image_to_text\\test_output\\page_0041_crop\\cropped_lines\\r18_l003_text.jpg"
+        },
+        {
+          "line_id": "r18_l004",
+          "crop_path": "D:\\Project\\Image_to_text\\test_output\\page_0041_crop\\cropped_lines\\r18_l004_text.jpg"
+        }
+      ]
+    },
+    {
+      "block_id": 19,
+      "block_order": 18,
+      "block_label": "text",
+      "block_content": "a) Tính và lp bng các giá tr tương ng ca S khi t nhn các giá tr ln lưt là1; 2; 3; 4 (gi).\n",
+      "is_formula": false,
+      "is_table": false,
+      "lines": [
+        {
+          "line_id": "r19_l000",
+          "crop_path": "D:\\Project\\Image_to_text\\test_output\\page_0041_crop\\cropped_lines\\r19_l000_text.jpg"
+        },
+        {
+          "line_id": "r19_l001",
+          "crop_path": "D:\\Project\\Image_to_text\\test_output\\page_0041_crop\\cropped_lines\\r19_l001_text.jpg"
+        }
+      ]
+    },
+    {
+      "block_id": 20,
+      "block_order": 19,
+      "block_label": "text",
+      "block_content": "b) Vi mi giá tr ca t, ta xác đnh đưc bao nhiêu giá tr tương úng ca S?",
+      "is_formula": false,
+      "is_table": false,
+      "lines": [
+        {
+          "line_id": "r20_l000",
+          "crop_path": "D:\\Project\\Image_to_text\\test_output\\page_0041_crop\\cropped_lines\\r20_l000_text.jpg"
+        }
+      ]
+    },
+    {
+      "block_id": 21,
+      "block_order": 20,
+      "block_label": "text",
+      "block_content": "HD2Nhit đ T (°C) ti các thi đim t (gi) ca Hà Ni vào mt ngày đưc cho trong bng sau:",
+      "is_formula": false,
+      "is_table": false,
+      "lines": [
+        {
+          "line_id": "r21_l000",
+          "crop_path": "D:\\Project\\Image_to_text\\test_output\\page_0041_crop\\cropped_lines\\r21_l000_text.jpg"
+        },
+        {
+          "line_id": "r21_l001",
+          "crop_path": "D:\\Project\\Image_to_text\\test_output\\page_0041_crop\\cropped_lines\\r21_l001_text.jpg"
+        },
+        {
+          "line_id": "r21_l002",
+          "crop_path": "D:\\Project\\Image_to_text\\test_output\\page_0041_crop\\cropped_lines\\r21_l002_text.jpg"
+        }
+      ]
+    },
+    {
+      "block_id": 23,
+      "block_order": 21,
+      "block_label": "text",
+      "block_content": "a) Hãy cho bit nhit đ ca Hà Ni vào thi đim 12 gi trưa ngày hôm đó.",
+      "is_formula": false,
+      "is_table": false,
+      "lines": [
+        {
+          "line_id": "r23_l000",
+          "crop_path": "D:\\Project\\Image_to_text\\test_output\\page_0041_crop\\cropped_lines\\r23_l000_text.jpg"
+        }
+      ]
+    },
+    {
+      "block_id": 24,
+      "block_order": 22,
+      "block_label": "text",
+      "block_content": "b) Vi mi giá tr ca t, ta xác đnh đưc bao nhiêu giá tr tương ng ca T?",
+      "is_formula": false,
+      "is_table": false,
+      "lines": [
+        {
+          "line_id": "r24_l000",
+          "crop_path": "D:\\Project\\Image_to_text\\test_output\\page_0041_crop\\cropped_lines\\r24_l000_text.jpg"
+        }
+      ]
+    },
+    {
+      "block_id": 25,
+      "block_order": 23,
+      "block_label": "text",
+      "block_content": "Nu đi lưng y ph thuc vào đi lưng thay đi x sao cho vi mi giá tr ca x ta luôn xác đnh đưc ch mt giá tr tương úng ca y thì y đưc gi là hàm s ca x vàx gi là bin s.\n",
+      "is_formula": false,
+      "is_table": false,
+      "lines": [
+        {
+          "line_id": "r25_l000",
+          "crop_path": "D:\\Project\\Image_to_text\\test_output\\page_0041_crop\\cropped_lines\\r25_l000_text.jpg"
+        },
+        {
+          "line_id": "r25_l001",
+          "crop_path": "D:\\Project\\Image_to_text\\test_output\\page_0041_crop\\cropped_lines\\r25_l001_text.jpg"
+        },
+        {
+          "line_id": "r25_l002",
+          "crop_path": "D:\\Project\\Image_to_text\\test_output\\page_0041_crop\\cropped_lines\\r25_l002_text.jpg"
+        }
+      ]
+    },
+    {
+      "block_id": 16,
+      "block_order": null,
+      "block_label": "chart",
+      "block_content": "Sn lưng tiêu th ô tô trong 5 tháng đàu năm 202025 000\n19 15419 08120 00017 616\nS6 ô to (chiéc)10 00015 000-15 787-11 7615 000\n0\nTháng 1Tháng 2Tháng 3Tháng 4Tháng 5\nThâng ",
+      "is_formula": false,
+      "is_table": false,
+      "lines": [
+        {
+          "line_id": "r16_l000",
+          "crop_path": "D:\\Project\\Image_to_text\\test_output\\page_0041_crop\\cropped_lines\\r16_l000_chart.jpg"
+        },
+        {
+          "line_id": "r16_l001",
+          "crop_path": "D:\\Project\\Image_to_text\\test_output\\page_0041_crop\\cropped_lines\\r16_l001_chart.jpg"
+        },
+        {
+          "line_id": "r16_l002",
+          "crop_path": "D:\\Project\\Image_to_text\\test_output\\page_0041_crop\\cropped_lines\\r16_l002_chart.jpg"
+        },
+        {
+          "line_id": "r16_l003",
+          "crop_path": "D:\\Project\\Image_to_text\\test_output\\page_0041_crop\\cropped_lines\\r16_l003_chart.jpg"
+        },
+        {
+          "line_id": "r16_l004",
+          "crop_path": "D:\\Project\\Image_to_text\\test_output\\page_0041_crop\\cropped_lines\\r16_l004_chart.jpg"
+        },
+        {
+          "line_id": "r16_l005",
+          "crop_path": "D:\\Project\\Image_to_text\\test_output\\page_0041_crop\\cropped_lines\\r16_l005_chart.jpg"
+        },
+        {
+          "line_id": "r16_l006",
+          "crop_path": "D:\\Project\\Image_to_text\\test_output\\page_0041_crop\\cropped_lines\\r16_l006_chart.jpg"
+        },
+        {
+          "line_id": "r16_l007",
+          "crop_path": "D:\\Project\\Image_to_text\\test_output\\page_0041_crop\\cropped_lines\\r16_l007_chart.jpg"
+        },
+        {
+          "line_id": "r16_l008",
+          "crop_path": "D:\\Project\\Image_to_text\\test_output\\page_0041_crop\\cropped_lines\\r16_l008_chart.jpg"
+        },
+        {
+          "line_id": "r16_l009",
+          "crop_path": "D:\\Project\\Image_to_text\\test_output\\page_0041_crop\\cropped_lines\\r16_l009_chart.jpg"
+        },
+        {
+          "line_id": "r16_l010",
+          "crop_path": "D:\\Project\\Image_to_text\\test_output\\page_0041_crop\\cropped_lines\\r16_l010_chart.jpg"
+        },
+        {
+          "line_id": "r16_l011",
+          "crop_path": "D:\\Project\\Image_to_text\\test_output\\page_0041_crop\\cropped_lines\\r16_l011_chart.jpg"
+        },
+        {
+          "line_id": "r16_l012",
+          "crop_path": "D:\\Project\\Image_to_text\\test_output\\page_0041_crop\\cropped_lines\\r16_l012_chart.jpg"
+        },
+        {
+          "line_id": "r16_l013",
+          "crop_path": "D:\\Project\\Image_to_text\\test_output\\page_0041_crop\\cropped_lines\\r16_l013_chart.jpg"
+        },
+        {
+          "line_id": "r16_l014",
+          "crop_path": "D:\\Project\\Image_to_text\\test_output\\page_0041_crop\\cropped_lines\\r16_l014_chart.jpg"
+        },
+        {
+          "line_id": "r16_l015",
+          "crop_path": "D:\\Project\\Image_to_text\\test_output\\page_0041_crop\\cropped_lines\\r16_l015_chart.jpg"
+        },
+        {
+          "line_id": "r16_l016",
+          "crop_path": "D:\\Project\\Image_to_text\\test_output\\page_0041_crop\\cropped_lines\\r16_l016_chart.jpg"
+        },
+        {
+          "line_id": "r16_l017",
+          "crop_path": "D:\\Project\\Image_to_text\\test_output\\page_0041_crop\\cropped_lines\\r16_l017_chart.jpg"
+        },
+        {
+          "line_id": "r16_l018",
+          "crop_path": "D:\\Project\\Image_to_text\\test_output\\page_0041_crop\\cropped_lines\\r16_l018_chart.jpg"
+        },
+        {
+          "line_id": "r16_l019",
+          "crop_path": "D:\\Project\\Image_to_text\\test_output\\page_0041_crop\\cropped_lines\\r16_l019_chart.jpg"
+        }
+      ]
+    },
+    {
+      "block_id": 17,
+      "block_order": null,
+      "block_label": "figure_title",
+      "block_content": "Hình 7.1. (Theo Hip hi các nhà sàn xut ô tô Vit Nam (VAMA))",
+      "is_formula": false,
+      "is_table": false,
+      "lines": [
+        {
+          "line_id": "r17_l000",
+          "crop_path": "D:\\Project\\Image_to_text\\test_output\\page_0041_crop\\cropped_lines\\r17_l000_figure_title.jpg"
+        },
+        {
+          "line_id": "r17_l001",
+          "crop_path": "D:\\Project\\Image_to_text\\test_output\\page_0041_crop\\cropped_lines\\r17_l001_figure_title.jpg"
+        }
+      ]
+    },
+    {
+      "block_id": 22,
+      "block_order": null,
+      "block_label": "table",
+      "block_content": "<html><body><table><tr><td>t (giò)</td><td>0</td><td>4</td><td>8</td><td>12</td><td>16</td><td>20</td></tr><tr><td>T (°C)</td><td>24</td><td>25</td><td>27</td><td>30</td><td>28</td><td>27</td></tr></table></body></html>",
+      "is_formula": false,
+      "is_table": true,
+      "lines": [
+        {
+          "line_id": "r22_l000",
+          "crop_path": "D:\\Project\\Image_to_text\\test_output\\page_0041_crop\\cropped_lines\\r22_l000_table.jpg"
+        },
+        {
+          "line_id": "r22_l001",
+          "crop_path": "D:\\Project\\Image_to_text\\test_output\\page_0041_crop\\cropped_lines\\r22_l001_table.jpg"
+        },
+        {
+          "line_id": "r22_l002",
+          "crop_path": "D:\\Project\\Image_to_text\\test_output\\page_0041_crop\\cropped_lines\\r22_l002_table.jpg"
+        },
+        {
+          "line_id": "r22_l003",
+          "crop_path": "D:\\Project\\Image_to_text\\test_output\\page_0041_crop\\cropped_lines\\r22_l003_table.jpg"
+        },
+        {
+          "line_id": "r22_l004",
+          "crop_path": "D:\\Project\\Image_to_text\\test_output\\page_0041_crop\\cropped_lines\\r22_l004_table.jpg"
+        },
+        {
+          "line_id": "r22_l005",
+          "crop_path": "D:\\Project\\Image_to_text\\test_output\\page_0041_crop\\cropped_lines\\r22_l005_table.jpg"
+        },
+        {
+          "line_id": "r22_l006",
+          "crop_path": "D:\\Project\\Image_to_text\\test_output\\page_0041_crop\\cropped_lines\\r22_l006_table.jpg"
+        },
+        {
+          "line_id": "r22_l007",
+          "crop_path": "D:\\Project\\Image_to_text\\test_output\\page_0041_crop\\cropped_lines\\r22_l007_table.jpg"
+        },
+        {
+          "line_id": "r22_l008",
+          "crop_path": "D:\\Project\\Image_to_text\\test_output\\page_0041_crop\\cropped_lines\\r22_l008_table.jpg"
+        },
+        {
+          "line_id": "r22_l009",
+          "crop_path": "D:\\Project\\Image_to_text\\test_output\\page_0041_crop\\cropped_lines\\r22_l009_table.jpg"
+        },
+        {
+          "line_id": "r22_l010",
+          "crop_path": "D:\\Project\\Image_to_text\\test_output\\page_0041_crop\\cropped_lines\\r22_l010_table.jpg"
+        },
+        {
+          "line_id": "r22_l011",
+          "crop_path": "D:\\Project\\Image_to_text\\test_output\\page_0041_crop\\cropped_lines\\r22_l011_table.jpg"
+        },
+        {
+          "line_id": "r22_l012",
+          "crop_path": "D:\\Project\\Image_to_text\\test_output\\page_0041_crop\\cropped_lines\\r22_l012_table.jpg"
+        },
+        {
+          "line_id": "r22_l013",
+          "crop_path": "D:\\Project\\Image_to_text\\test_output\\page_0041_crop\\cropped_lines\\r22_l013_table.jpg"
+        }
+      ]
+    },
+    {
+      "block_id": 26,
+      "block_order": null,
+      "block_label": "number",
+      "block_content": "40",
+      "is_formula": false,
+      "is_table": false,
+      "lines": [
+        {
+          "line_id": "r26_l000",
+          "crop_path": "D:\\Project\\Image_to_text\\test_output\\page_0041_crop\\cropped_lines\\r26_l000_number.jpg"
+        }
+      ]
+    }
+  ],
+  "tables": [
+    {
+      "table_id": 22,
+      "rows": 0,
+      "cols": 0,
+      "cells": [],
+      "error": "No cells found"
+    }
+  ],
+  "unassigned": []
+}

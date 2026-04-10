@@ -1,0 +1,200 @@
+{
+  "source_image": "D:\\Project\\Image_to_text\\table_input\\page_0037.png",
+  "pp_json": "D:\\Project\\Image_to_text\\test_output\\page_0037_crop\\page_0037_res.json",
+  "regions": [
+    {
+      "block_id": 0,
+      "block_order": 1,
+      "block_label": "text",
+      "block_content": "7.9. Nhân dp khai trương, mt siêu th đin máy đã gim giá nhiu mt hàng đ thu hút khách hàng. Tng giá niêm yt ca mt chic ti vi loi A và mt chic t lnh loi B là36,8 triu đng. Trong dp này, ti vi loi A đưc gim 30% và t lnh loi B đưc gim 25% nên bác Cưng đã mua mt chic ti vi và mt chic t lnh nói trên vi tng s tin là 26,805 triu đng. Hi giá niêm yt ca mi chic ti vi loi A và mi chic t lanh loai B là bao nhiêu?\n",
+      "is_formula": false,
+      "is_table": false,
+      "lines": [
+        {
+          "line_id": "r0_l000",
+          "crop_path": "D:\\Project\\Image_to_text\\test_output\\page_0037_crop\\cropped_lines\\r0_l000_text.jpg"
+        },
+        {
+          "line_id": "r0_l001",
+          "crop_path": "D:\\Project\\Image_to_text\\test_output\\page_0037_crop\\cropped_lines\\r0_l001_text.jpg"
+        },
+        {
+          "line_id": "r0_l002",
+          "crop_path": "D:\\Project\\Image_to_text\\test_output\\page_0037_crop\\cropped_lines\\r0_l002_text.jpg"
+        },
+        {
+          "line_id": "r0_l003",
+          "crop_path": "D:\\Project\\Image_to_text\\test_output\\page_0037_crop\\cropped_lines\\r0_l003_text.jpg"
+        },
+        {
+          "line_id": "r0_l004",
+          "crop_path": "D:\\Project\\Image_to_text\\test_output\\page_0037_crop\\cropped_lines\\r0_l004_text.jpg"
+        },
+        {
+          "line_id": "r0_l005",
+          "crop_path": "D:\\Project\\Image_to_text\\test_output\\page_0037_crop\\cropped_lines\\r0_l005_text.jpg"
+        }
+      ]
+    },
+    {
+      "block_id": 1,
+      "block_order": 2,
+      "block_label": "text",
+      "block_content": "7.10. Bn Nam đi xe đp ri nhà lúc 14 gi vi vn tc 12 km/h. Khi Hùng đn nhà Nam vào lúc 14 gi 10 phút thì m Nam ch hưng đưng đi ca Nam cho Hùng và Hùng đi xe đp đui theo vi vn tc 18 km/h. Hi đn lúc my gi thì Hùng đui kp Nam?",
+      "is_formula": false,
+      "is_table": false,
+      "lines": [
+        {
+          "line_id": "r1_l000",
+          "crop_path": "D:\\Project\\Image_to_text\\test_output\\page_0037_crop\\cropped_lines\\r1_l000_text.jpg"
+        },
+        {
+          "line_id": "r1_l001",
+          "crop_path": "D:\\Project\\Image_to_text\\test_output\\page_0037_crop\\cropped_lines\\r1_l001_text.jpg"
+        },
+        {
+          "line_id": "r1_l002",
+          "crop_path": "D:\\Project\\Image_to_text\\test_output\\page_0037_crop\\cropped_lines\\r1_l002_text.jpg"
+        }
+      ]
+    },
+    {
+      "block_id": 2,
+      "block_order": 3,
+      "block_label": "text",
+      "block_content": "7.11. Hai công ty vin thông đưa ra hai gói cưc cho đin thoi c đnh như sau:",
+      "is_formula": false,
+      "is_table": false,
+      "lines": [
+        {
+          "line_id": "r2_l000",
+          "crop_path": "D:\\Project\\Image_to_text\\test_output\\page_0037_crop\\cropped_lines\\r2_l000_text.jpg"
+        }
+      ]
+    },
+    {
+      "block_id": 4,
+      "block_order": 4,
+      "block_label": "text",
+      "block_content": "a) Gi x là s phút gi trong tháng. Hãy biu th theo x, s tin phi tr trong tháng (tính theo nghìn đng) khi s dng migói cưc nói trên.\n",
+      "is_formula": false,
+      "is_table": false,
+      "lines": [
+        {
+          "line_id": "r4_l000",
+          "crop_path": "D:\\Project\\Image_to_text\\test_output\\page_0037_crop\\cropped_lines\\r4_l000_text.jpg"
+        },
+        {
+          "line_id": "r4_l001",
+          "crop_path": "D:\\Project\\Image_to_text\\test_output\\page_0037_crop\\cropped_lines\\r4_l001_text.jpg"
+        }
+      ]
+    },
+    {
+      "block_id": 5,
+      "block_order": 5,
+      "block_label": "text",
+      "block_content": "b) Hi vi bao nhiêu phút gi thì s tin phi tr trong tháng khi s dng đch v ca ¿u u  u u u  u ",
+      "is_formula": false,
+      "is_table": false,
+      "lines": [
+        {
+          "line_id": "r5_l000",
+          "crop_path": "D:\\Project\\Image_to_text\\test_output\\page_0037_crop\\cropped_lines\\r5_l000_text.jpg"
+        },
+        {
+          "line_id": "r5_l001",
+          "crop_path": "D:\\Project\\Image_to_text\\test_output\\page_0037_crop\\cropped_lines\\r5_l001_text.jpg"
+        }
+      ]
+    },
+    {
+      "block_id": 3,
+      "block_order": null,
+      "block_label": "table",
+      "block_content": "<html><body><table><tr><td></td><td>Cuc thuê bao hng tháng (đng)</td><td>Giá cưc mi phút gi (đng)</td></tr><tr><td>Công ty A</td><td>32 000</td><td>900</td></tr><tr><td>Công ty B</td><td>38000</td><td>700</td></tr></table></body></html>",
+      "is_formula": false,
+      "is_table": true,
+      "lines": [
+        {
+          "line_id": "r3_l000",
+          "crop_path": "D:\\Project\\Image_to_text\\test_output\\page_0037_crop\\cropped_lines\\r3_l000_table.jpg"
+        },
+        {
+          "line_id": "r3_l001",
+          "crop_path": "D:\\Project\\Image_to_text\\test_output\\page_0037_crop\\cropped_lines\\r3_l001_table.jpg"
+        },
+        {
+          "line_id": "r3_l002",
+          "crop_path": "D:\\Project\\Image_to_text\\test_output\\page_0037_crop\\cropped_lines\\r3_l002_table.jpg"
+        },
+        {
+          "line_id": "r3_l003",
+          "crop_path": "D:\\Project\\Image_to_text\\test_output\\page_0037_crop\\cropped_lines\\r3_l003_table.jpg"
+        },
+        {
+          "line_id": "r3_l004",
+          "crop_path": "D:\\Project\\Image_to_text\\test_output\\page_0037_crop\\cropped_lines\\r3_l004_table.jpg"
+        },
+        {
+          "line_id": "r3_l005",
+          "crop_path": "D:\\Project\\Image_to_text\\test_output\\page_0037_crop\\cropped_lines\\r3_l005_table.jpg"
+        },
+        {
+          "line_id": "r3_l006",
+          "crop_path": "D:\\Project\\Image_to_text\\test_output\\page_0037_crop\\cropped_lines\\r3_l006_table.jpg"
+        },
+        {
+          "line_id": "r3_l007",
+          "crop_path": "D:\\Project\\Image_to_text\\test_output\\page_0037_crop\\cropped_lines\\r3_l007_table.jpg"
+        },
+        {
+          "line_id": "r3_l008",
+          "crop_path": "D:\\Project\\Image_to_text\\test_output\\page_0037_crop\\cropped_lines\\r3_l008_table.jpg"
+        },
+        {
+          "line_id": "r3_l009",
+          "crop_path": "D:\\Project\\Image_to_text\\test_output\\page_0037_crop\\cropped_lines\\r3_l009_table.jpg"
+        }
+      ]
+    },
+    {
+      "block_id": 6,
+      "block_order": null,
+      "block_label": "footer",
+      "block_content": "VI CUÔC SÔNG ",
+      "is_formula": false,
+      "is_table": false,
+      "lines": [
+        {
+          "line_id": "r6_l000",
+          "crop_path": "D:\\Project\\Image_to_text\\test_output\\page_0037_crop\\cropped_lines\\r6_l000_footer.jpg"
+        }
+      ]
+    },
+    {
+      "block_id": 7,
+      "block_order": null,
+      "block_label": "number",
+      "block_content": "36",
+      "is_formula": false,
+      "is_table": false,
+      "lines": [
+        {
+          "line_id": "r7_l000",
+          "crop_path": "D:\\Project\\Image_to_text\\test_output\\page_0037_crop\\cropped_lines\\r7_l000_number.jpg"
+        }
+      ]
+    }
+  ],
+  "tables": [
+    {
+      "table_id": 3,
+      "rows": 0,
+      "cols": 0,
+      "cells": [],
+      "error": "No cells found"
+    }
+  ],
+  "unassigned": []
+}
