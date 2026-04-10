@@ -1,0 +1,28 @@
+# Python cache
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+
+# Virtual envs
+.venv/
+venv/
+env/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+
+# Local outputs and generated artifacts
+test_output/
+outpu*_sgk/
+output/
+
+# Model/log artifacts
+*.log
+*.tmp
+*.cache
+
+# Optional notebook checkpoints
+.ipynb_checkpoints/
